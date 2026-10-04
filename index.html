@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
 
   <title>SSS Furniture Removals | Secunda & Nationwide</title>
 
@@ -22,7 +25,6 @@
     rel="stylesheet"
   >
 
-  <!-- Modern Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <link
@@ -135,8 +137,8 @@
     }
 
     .service-icon [data-lucide] {
-      width: 27px;
-      height: 27px;
+      width: 38px;
+      height: 38px;
       stroke-width: 1.8;
     }
 
@@ -201,15 +203,6 @@
       box-shadow: 0 8px 22px rgba(255, 193, 7, 0.22);
     }
 
-    .footer-contact-item [data-lucide] {
-      width: 17px;
-      height: 17px;
-      color: var(--white);
-      flex-shrink: 0;
-      stroke-width: 1.8;
-      margin-top: 2px;
-    }
-
     .footer-btn [data-lucide] {
       width: 16px;
       height: 16px;
@@ -228,86 +221,130 @@
     ========================================================= */
 
     .professional-navbar {
-      background: rgba(11, 30, 61, 0.98);
-      padding: 12px 0;
-      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+      background: #ffffff;
+      padding: 4px 0;
+      box-shadow: 0 4px 18px rgba(11, 30, 61, 0.12);
+      border-bottom: 1px solid rgba(11, 30, 61, 0.08);
       z-index: 9999;
     }
 
-    .brand-area {
+    .logo-brand {
       display: flex;
       align-items: center;
-      gap: 14px;
+      padding: 0;
+      margin: 0;
     }
 
-    .brand-truck {
-      width: 44px;
-      height: 42px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--yellow);
-      flex-shrink: 0;
-      border-right: 1px solid rgba(255, 193, 7, 0.45);
-      padding-right: 14px;
-      box-sizing: content-box;
-    }
-
-    .brand-truck i {
-      line-height: 1;
+    .navbar-logo {
       display: block;
-      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.18));
+      width: 235px;
+      height: 82px;
+      object-fit: contain;
+      object-position: center;
     }
 
-    .brand-text {
-      line-height: 1.05;
+    .professional-navbar .navbar-collapse {
+      justify-content: flex-end;
     }
 
-    .brand-main {
-      color: var(--white);
-      font-size: 17px;
-      font-weight: 900;
-      letter-spacing: 1px;
+    .professional-navbar .nav-link {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--navy) !important;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 12px 14px !important;
+      border-radius: 6px;
+      transition: color 0.25s ease, background 0.25s ease;
     }
 
-    .brand-sub {
-      color: var(--yellow);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 1.7px;
-      margin-top: 4px;
+    .professional-navbar .nav-link svg {
+      width: 17px;
+      height: 17px;
+      stroke-width: 2.2;
+    }
+
+    .professional-navbar .nav-link:hover,
+    .professional-navbar .nav-link:focus {
+      color: var(--yellow) !important;
+      background: rgba(11, 30, 61, 0.04);
     }
 
     .professional-toggler {
-      border: 2px solid var(--yellow);
+      border: 2px solid var(--navy);
+      background: #ffffff;
       padding: 7px 10px;
       border-radius: 6px;
     }
 
     .professional-toggler .navbar-toggler-icon {
-      filter: brightness(0) invert(1);
+      filter: brightness(0) saturate(100%) invert(12%) sepia(22%) saturate(2081%) hue-rotate(181deg) brightness(88%) contrast(96%);
     }
 
     .professional-dropdown {
-      background: var(--navy);
-      border: 1px solid rgba(255, 193, 7, 0.35);
-      border-radius: 10px;
-      padding: 8px;
-      margin-top: 10px;
-      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      padding: 0;
+      margin-top: 0;
+      box-shadow: none;
+      gap: 3px;
     }
 
     .professional-dropdown .nav-link {
-      color: var(--white) !important;
-      font-weight: 700;
-      padding: 12px 15px !important;
-      border-radius: 7px;
-      transition: 0.25s ease;
+      color: var(--navy) !important;
+      font-weight: 800;
+      padding: 12px 14px !important;
+      border-radius: 6px;
     }
 
     .professional-dropdown .nav-link:hover {
-      background: var(--yellow);
-      color: var(--navy) !important;
+      background: rgba(11, 30, 61, 0.04);
+      color: var(--yellow) !important;
+    }
+
+    @media (min-width: 992px) {
+
+      .professional-dropdown .nav-link::after {
+        content: '';
+        position: absolute;
+        left: 14px;
+        right: 14px;
+        bottom: 5px;
+        height: 2px;
+        background: var(--yellow);
+        transform: scaleX(0);
+        transform-origin: center;
+        transition: transform 0.25s ease;
+      }
+
+      .professional-dropdown .nav-link:hover::after,
+      .professional-dropdown .nav-link:focus::after {
+        transform: scaleX(1);
+      }
+
+    }
+
+    @media (max-width: 991.98px) {
+
+      .professional-navbar .navbar-collapse {
+        margin-top: 6px;
+        padding-top: 8px;
+        border-top: 1px solid rgba(11, 30, 61, 0.10);
+      }
+
+      .professional-dropdown {
+        background: #ffffff;
+        padding: 6px 0 10px;
+        gap: 2px;
+      }
+
+      .professional-dropdown .nav-link {
+        padding: 11px 14px !important;
+      }
+
     }
 
 
@@ -354,6 +391,7 @@
     }
 
     @keyframes heroEntrance {
+
       from {
         opacity: 0;
         transform: translateY(30px);
@@ -363,6 +401,7 @@
         opacity: 1;
         transform: translateY(0);
       }
+
     }
 
     .hero-label {
@@ -377,12 +416,12 @@
     }
 
     .hero h1 {
-      font-size: clamp(40px, 5.5vw, 70px);
-      line-height: 1;
+      font-size: clamp(28px, 3.6vw, 44px);
+      line-height: 1.14;
       font-weight: 700;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.02em;
       text-transform: none;
-      margin-bottom: 25px;
+      margin-bottom: 20px;
       max-width: 850px;
     }
 
@@ -422,6 +461,18 @@
       transform: translateY(-2px);
     }
 
+    .contact-form .btn-main {
+      background: transparent;
+      color: var(--navy);
+      border: 2px solid var(--navy);
+    }
+
+    .contact-form .btn-main:hover {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+
     .hero-buttons .btn-quote {
       background: transparent;
       color: var(--white);
@@ -453,30 +504,59 @@
       transform: translateY(-2px);
     }
 
+
+    /* =========================================================
+       HERO SERVICE STRIP
+    ========================================================= */
+
     .hero-bottom {
       position: absolute;
       bottom: 0;
       left: 0;
       width: 100%;
-      background: rgba(11, 30, 61, 0.94);
-      border-top: 2px solid rgba(255, 193, 7, 0.55);
-      padding: 18px 0;
+      background: rgba(11, 30, 61, 0.96);
+      border-top: 2px solid rgba(255, 193, 7, 0.65);
+      padding: 16px 0;
+      backdrop-filter: blur(4px);
     }
 
     .hero-bottom-inner {
       display: flex;
       justify-content: center;
       align-items: center;
-      flex-wrap: wrap;
-      gap: 12px 30px;
+      flex-wrap: nowrap;
       color: var(--white);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.8px;
       text-align: center;
     }
 
-    .hero-bottom-inner span {
+    .hero-service {
+      position: relative;
+      padding: 0 28px;
+      color: rgba(255,255,255,0.92);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      line-height: 1.4;
+      white-space: nowrap;
+      transition: color 0.25s ease;
+    }
+
+    .hero-service:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      right: 0;
+      width: 1px;
+      height: 22px;
+      background: rgba(255,255,255,0.25);
+      transform: translateY(-50%);
+    }
+
+    .hero-service:hover {
+      color: var(--yellow);
+    }
+
+    .hero-service span {
       color: var(--yellow);
     }
 
@@ -577,7 +657,7 @@
 
 
     /* =========================================================
-       ABOUT — WHITE BACKGROUND
+       ABOUT
     ========================================================= */
 
     .about-section {
@@ -603,7 +683,21 @@
     }
 
     .about-section .section-label {
-      color: var(--yellow);
+      color: var(--navy);
+      position: relative;
+      display: inline-block;
+      padding-bottom: 7px;
+    }
+
+    .about-section .section-label::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 42px;
+      height: 3px;
+      background: var(--yellow);
+      border-radius: 2px;
     }
 
     .about-section .section-title {
@@ -686,6 +780,25 @@
       background: var(--light);
       position: relative;
       overflow: hidden;
+    }
+
+    .services-section .section-label {
+      color: var(--navy);
+      position: relative;
+      display: inline-block;
+      padding-bottom: 7px;
+    }
+
+    .services-section .section-label::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      width: 42px;
+      height: 3px;
+      background: var(--yellow);
+      border-radius: 2px;
+      transform: translateX(-50%);
     }
 
     .service-card {
@@ -789,50 +902,6 @@
 
 
     /* =========================================================
-       PROCESS
-    ========================================================= */
-
-    .process-section {
-      background: var(--white);
-    }
-
-    .process-card {
-      position: relative;
-      text-align: center;
-      padding: 20px;
-    }
-
-    .process-number {
-      width: 70px;
-      height: 70px;
-      background: var(--yellow);
-      color: var(--navy);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 50%;
-      font-size: 24px;
-      font-weight: 700;
-      margin: 0 auto 20px;
-    }
-
-    .process-card h3 {
-      color: var(--navy);
-      font-size: 18px;
-      font-weight: 600;
-      text-transform: none;
-      letter-spacing: 0;
-      margin-bottom: 10px;
-    }
-
-    .process-card p {
-      color: #69778b;
-      font-size: 14px;
-      line-height: 1.7;
-    }
-
-
-    /* =========================================================
        COMPLETE MOVING ASSISTANCE
     ========================================================= */
 
@@ -879,9 +948,6 @@
       gap: 25px;
     }
 
-
-    /* Connecting line */
-
     .moving-process::before {
       content: "";
       position: absolute;
@@ -893,9 +959,6 @@
       z-index: 0;
     }
 
-
-    /* Individual step */
-
     .moving-step {
       position: relative;
       z-index: 1;
@@ -904,29 +967,20 @@
       padding: 0 12px;
     }
 
-
-    /* Icon */
-
     .moving-icon {
       width: 64px;
       height: 64px;
       margin: 0 auto 20px;
-
       display: flex;
       align-items: center;
       justify-content: center;
-
       background: var(--navy);
       color: var(--yellow);
-
       border-radius: 50%;
-
       border: 5px solid var(--light);
-
       box-shadow:
         0 0 0 1px rgba(11, 30, 61, 0.12),
         0 8px 20px rgba(11, 30, 61, 0.10);
-
       transition: 0.3s ease;
     }
 
@@ -945,26 +999,18 @@
         0 10px 25px rgba(11, 30, 61, 0.14);
     }
 
-
-    /* Step text */
-
     .moving-step h3 {
       margin: 0 0 10px;
-
       color: var(--navy);
-
       font-size: 17px;
       font-weight: 600;
-
       text-transform: none;
       letter-spacing: 0;
     }
 
     .moving-step p {
       margin: 0;
-
       color: #64748b;
-
       font-size: 13px;
       line-height: 1.65;
     }
@@ -1017,9 +1063,6 @@
       line-height: 1.8;
       margin-bottom: 28px;
     }
-
-
-    /* ONLY CHANGE: CTA QUOTE BUTTON */
 
     .cta-section .btn-quote {
       background: var(--white);
@@ -1255,44 +1298,338 @@
       box-shadow: 0 0 0 0.2rem rgba(255,193,7,0.15);
     }
 
+    .quote-form .btn-main {
+      background: var(--navy);
+      color: var(--white);
+      border: 2px solid var(--navy);
+    }
+
+    .quote-form .btn-main:hover {
+      background: transparent;
+      color: var(--navy);
+      border-color: var(--navy);
+      transform: translateY(-2px);
+    }
+
+
+    /* =========================================================
+       MULTI-STEP QUOTE FORM
+    ========================================================= */
+
+    .multi-step-form {
+      position: relative;
+    }
+
+    .quote-progress {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .quote-progress-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #9aa5b5;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      white-space: nowrap;
+    }
+
+    .quote-progress-item span {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid #dbe1e8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      background: #fff;
+    }
+
+    .quote-progress-item.active {
+      color: var(--navy);
+    }
+
+    .quote-progress-item.active span {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+    }
+
+    .quote-progress-item.completed {
+      color: var(--navy);
+    }
+
+    .quote-progress-item.completed span {
+      background: var(--yellow);
+      border-color: var(--yellow);
+      color: var(--navy);
+    }
+
+    .quote-progress-line {
+      height: 1px;
+      flex: 1;
+      min-width: 10px;
+      background: #dbe1e8;
+    }
+
+    .quote-step {
+      display: none;
+    }
+
+    .quote-step.active {
+      display: block;
+      animation: quoteStepIn .25s ease;
+    }
+
+    @keyframes quoteStepIn {
+      from { opacity: 0; transform: translateX(10px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .quote-step-heading {
+      margin-bottom: 22px;
+    }
+
+    .quote-step-heading > span {
+      color: #7a8799;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .12em;
+    }
+
+    .quote-step-heading h4 {
+      color: var(--navy);
+      font-size: 20px;
+      font-weight: 700;
+      margin: 5px 0 5px;
+    }
+
+    .quote-step-heading p {
+      color: #68778d;
+      font-size: 12px;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .quote-check-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+    }
+
+    .quote-check {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-height: 46px;
+      padding: 10px 12px;
+      border: 1px solid #dbe1e8;
+      border-radius: 5px;
+      cursor: pointer;
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      transition: border-color .2s ease, background .2s ease;
+    }
+
+    .quote-check:hover {
+      border-color: var(--yellow);
+      background: #fffdf5;
+    }
+
+    .quote-check input {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--navy);
+      flex-shrink: 0;
+    }
+
+    .quote-step-actions {
+      display: flex;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .quote-step-actions .btn-main,
+    .quote-step-actions .btn-outline-main {
+      flex: 1;
+      min-height: 50px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 0;
+    }
+
+    .quote-next {
+      width: 100%;
+      min-height: 52px;
+      margin-top: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+    }
+
+    .quote-note {
+      margin: 15px 0 0;
+      color: #7a8799;
+      font-size: 10px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    /* =========================================================
+       CONTACT LAYOUT
+    ========================================================= */
+
+    .contact-layout {
+      max-width: 1180px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .contact-info-column {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .contact-info-card {
+      width: 100%;
+    }
+
+    .contact-form-column {
+      display: flex;
+      justify-content: center;
+    }
+
+    .contact-form-column .contact-form {
+      width: 100%;
+      max-width: 650px;
+    }
+
+    @media (min-width: 992px) {
+
+      .contact-info-column {
+        padding-right: 20px;
+      }
+
+    }
+
+    @media (max-width: 991.98px) {
+
+      .contact-layout {
+        text-align: center;
+      }
+
+      .contact-info-column {
+        align-items: center;
+      }
+
+      .contact-info-column .section-text {
+        max-width: 650px;
+      }
+
+      .contact-info-card {
+        text-align: left;
+      }
+
+      .contact-form-column {
+        width: 100%;
+      }
+
+    }
+
 
     /* =========================================================
        FOOTER
     ========================================================= */
 
     footer {
-      background: var(--dark);
-      color: var(--white);
-      padding: 65px 0 25px;
+      background: #ffffff;
+      color: var(--navy);
+      padding: 65px 0 0;
+      border-top: 3px solid var(--yellow);
+      box-shadow: 0 -8px 30px rgba(11,30,61,0.05);
+    }
+
+    .footer-main {
+      padding-bottom: 55px;
+    }
+
+    .footer-brand-block {
+      max-width: 430px;
     }
 
     .footer-brand {
-      color: var(--white);
-      font-weight: 900;
-      font-size: 22px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
+      color: var(--navy);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      text-transform: none;
+      letter-spacing: -0.02em;
+      line-height: 1.14;
     }
 
     .footer-brand span {
       color: var(--yellow);
+      font-weight: 700;
+    }
+
+    .footer-tagline {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 9px;
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+    }
+
+    .footer-tagline::before {
+      content: '';
+      width: 28px;
+      height: 2px;
+      background: var(--yellow);
+      display: inline-block;
     }
 
     .footer-description {
-      color: rgba(255,255,255,0.65);
+      color: #536174;
       font-size: 13px;
       line-height: 1.8;
-      margin-top: 15px;
+      margin: 20px 0 0;
       max-width: 400px;
     }
 
     .footer-heading {
-      color: var(--yellow);
+      position: relative;
+      color: var(--navy);
       font-size: 12px;
-      font-weight: 700;
-      text-transform: none;
-      letter-spacing: 0.5px;
-      margin-bottom: 18px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 22px;
+      padding-bottom: 11px;
+    }
+
+    .footer-heading::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 32px;
+      height: 2px;
+      background: var(--yellow);
     }
 
     .footer-links {
@@ -1302,41 +1639,41 @@
     }
 
     .footer-links li {
-      margin-bottom: 10px;
+      margin-bottom: 13px;
     }
 
     .footer-links a {
-      color: rgba(255,255,255,0.7);
+      display: inline-flex;
+      align-items: center;
+      color: var(--navy);
       font-size: 13px;
+      font-weight: 600;
       transition: 0.2s ease;
+    }
+
+    .footer-links a::before {
+      content: '›';
+      color: var(--yellow);
+      font-size: 17px;
+      line-height: 1;
+      margin-right: 8px;
+      transition: transform 0.2s ease;
     }
 
     .footer-links a:hover {
       color: var(--yellow);
     }
 
-    .footer-contact-item {
-      display: flex;
-      gap: 10px;
-      margin-bottom: 13px;
-    }
-
-    .footer-contact-item a,
-    .footer-contact-item span {
-      color: rgba(255,255,255,0.75);
-      font-size: 13px;
-      line-height: 1.5;
-    }
-
-    .footer-contact-item a:hover {
-      color: var(--yellow);
+    .footer-links a:hover::before {
+      transform: translateX(3px);
     }
 
     .footer-buttons {
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
+      flex-wrap: wrap;
       gap: 10px;
-      margin-top: 20px;
+      margin-top: 25px;
     }
 
     .footer-btn {
@@ -1344,45 +1681,56 @@
       justify-content: center;
       align-items: center;
       gap: 8px;
-      padding: 11px 18px;
+      min-height: 42px;
+      padding: 10px 17px;
       border-radius: 5px;
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 800;
       text-transform: uppercase;
+      letter-spacing: 0.4px;
       transition: 0.25s ease;
+    }
+
+    .footer-btn svg {
+      width: 15px;
+      height: 15px;
     }
 
     .footer-btn-call {
       background: var(--yellow);
       color: var(--navy);
+      border: 1px solid var(--yellow);
     }
 
     .footer-btn-call:hover {
-      background: var(--white);
-      color: var(--navy);
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
     }
 
     .footer-btn-email {
-      border: 1px solid var(--yellow);
-      color: var(--yellow);
+      background: transparent;
+      color: var(--navy);
+      border: 1px solid var(--navy);
     }
 
     .footer-btn-email:hover {
-      background: var(--yellow);
-      color: var(--navy);
+      background: var(--navy);
+      color: var(--white);
     }
 
 
-    /* COPYRIGHT */
+    /* =========================================================
+       COPYRIGHT
+    ========================================================= */
 
     .footer-bottom {
-      border-top: 1px solid rgba(255,255,255,0.1);
-      margin-top: 45px;
-      margin-bottom: -25px;
-      padding: 20px 0 25px;
+      border-top: 1px solid rgba(11,30,61,0.10);
+      margin: 0;
+      padding: 21px 0 24px;
       text-align: center;
-      color: #FFFFFF !important;
-      background: var(--dark);
+      color: #64748b !important;
+      background: transparent;
       font-size: 11px;
       line-height: 1.8;
       font-weight: 600;
@@ -1391,6 +1739,17 @@
       clear: both;
       opacity: 1 !important;
       transform: none !important;
+    }
+
+    .footer-bottom a {
+      color: var(--navy);
+      font-weight: 700;
+      transition: color 0.2s ease;
+    }
+
+    .footer-bottom a:hover {
+      color: var(--yellow);
+      text-decoration: underline;
     }
 
 
@@ -1441,7 +1800,7 @@
       }
 
       .professional-dropdown {
-        margin-top: 10px;
+        margin-top: 0;
       }
 
     }
@@ -1450,269 +1809,244 @@
     @media (max-width: 767px) {
 
       .section-padding {
-        padding: 65px 0;
+        padding: 62px 0;
       }
 
-
-      /* -------------------------
-         MOBILE NAVBAR
-      ------------------------- */
-
-      .brand-area {
-        gap: 11px;
+      /* MOBILE NAVBAR */
+      .professional-navbar {
+        padding: 2px 0;
       }
 
-      .brand-truck {
-        width: 38px;
-        height: 38px;
-        padding-right: 11px;
+      .professional-navbar .container {
+        min-height: 68px;
       }
 
-      .brand-truck [data-lucide] {
-        width: 28px;
-        height: 28px;
+      .navbar-logo {
+        width: 188px;
+        height: 64px;
       }
 
-      .brand-main {
-        font-size: 15px;
+      .professional-toggler {
+        width: 46px;
+        height: 42px;
+        padding: 6px 9px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
       }
 
-      .brand-sub {
-        font-size: 9px;
-        letter-spacing: 1.5px;
+      .professional-navbar .navbar-collapse {
+        margin-top: 3px;
+        padding: 8px 0 10px;
       }
 
+      .professional-dropdown {
+        width: 100%;
+        gap: 2px;
+      }
 
-      /* -------------------------
-         MOBILE HERO
-      ------------------------- */
+      .professional-dropdown .nav-link {
+        min-height: 46px;
+        padding: 10px 12px !important;
+        font-size: 13px;
+        border-radius: 6px;
+      }
 
+      /* MOBILE HERO */
       .hero {
-        min-height: 720px;
+        min-height: 700px;
         align-items: flex-start;
-
         background:
           linear-gradient(
             90deg,
-            rgba(7, 21, 44, 0.88) 0%,
-            rgba(7, 21, 44, 0.70) 55%,
-            rgba(7, 21, 44, 0.48) 100%
+            rgba(7, 21, 44, 0.91) 0%,
+            rgba(7, 21, 44, 0.78) 54%,
+            rgba(7, 21, 44, 0.52) 100%
           ),
           url('img1.jpeg') 62% center / cover no-repeat;
       }
 
       .hero-content {
         width: 100%;
-        padding: 105px 0 135px;
+        padding: 102px 0 142px;
       }
 
       .hero-label {
-        font-size: 11px;
-        font-weight: 700;
-        letter-spacing: 1.4px;
-        line-height: 1.5;
-        margin-bottom: 14px;
-        padding-left: 10px;
-        border-left-width: 3px;
-        max-width: 230px;
+        font-size: 10px;
+        line-height: 1.45;
+        letter-spacing: 1.25px;
+        margin-bottom: 13px;
+        padding-left: 9px;
+        max-width: 225px;
       }
 
       .hero h1 {
-        font-size: 36px;
-        line-height: 1.02;
-        letter-spacing: -0.02em;
-        margin-bottom: 22px;
+        font-size: clamp(32px, 9vw, 38px);
+        line-height: 1.04;
+        margin-bottom: 20px;
         max-width: 330px;
       }
 
       .hero-description {
         max-width: 335px;
-        font-size: 14px;
-        line-height: 1.65;
-        margin-bottom: 24px;
+        font-size: 13.5px;
+        line-height: 1.7;
+        margin-bottom: 23px;
       }
-
-
-      /* -------------------------
-         MOBILE SECTION HEADINGS
-      ------------------------- */
-
-      .section-label {
-        font-size: 11px;
-        letter-spacing: 1.3px;
-        margin-bottom: 9px;
-      }
-
-      .section-title {
-        font-size: 28px;
-        line-height: 1.16;
-        font-weight: 700;
-        letter-spacing: -0.018em;
-        margin-bottom: 18px;
-      }
-
-      .about-section .section-title {
-        font-size: 28px;
-        margin-bottom: 18px;
-      }
-
-
-      /* -------------------------
-         MOBILE BUTTONS
-      ------------------------- */
 
       .hero-buttons {
-        display: flex;
-        flex-direction: row;
-        gap: 10px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
         width: 100%;
+        max-width: 360px;
       }
 
       .btn-main,
       .btn-outline-main {
-        flex: 1;
-        min-height: 58px;
-        padding: 12px 10px;
-        display: flex;
+        min-height: 54px;
+        width: 100%;
+        padding: 10px 9px;
+        display: inline-flex;
         align-items: center;
         justify-content: center;
         text-align: center;
-        font-size: 13px;
+        font-size: 11.5px;
         line-height: 1.25;
       }
 
+      .hero-buttons [data-lucide] {
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+      }
 
-      /* -------------------------
-         MOBILE SERVICE STRIP
-      ------------------------- */
-
+      /* MOBILE HERO SERVICE STRIP */
       .hero-bottom {
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 100%;
-        padding: 13px 0;
-        background: rgba(11, 30, 61, 0.96);
-        border-top: 2px solid rgba(255, 193, 7, 0.65);
+        padding: 11px 8px;
       }
 
       .hero-bottom-inner {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 8px 5px;
-        font-size: 9px;
-        line-height: 1.25;
-        letter-spacing: 0.7px;
+        width: 100%;
       }
 
-      .hero-bottom-inner div {
+      .hero-service {
+        min-height: 36px;
+        padding: 5px 7px;
+        font-size: 8.5px;
+        line-height: 1.3;
+        letter-spacing: 0.35px;
+        white-space: normal;
         text-align: center;
       }
 
-      .hero-bottom-inner > div:nth-child(even) {
+      .hero-service:nth-child(odd) {
+        border-right: 1px solid rgba(255,255,255,0.20);
+      }
+
+      .hero-service:nth-child(-n+2) {
+        border-bottom: 1px solid rgba(255,255,255,0.20);
+      }
+
+      .hero-service:not(:last-child)::after {
         display: none;
       }
 
-
-      /* -------------------------
-         MOBILE ABOUT
-      ------------------------- */
-
-      .about-section {
-        background: var(--white);
-        color: var(--navy);
+      /* MOBILE HEADINGS */
+      .section-label {
+        font-size: 10px;
+        letter-spacing: 1.2px;
       }
 
-      .about-panel {
-        padding: 5px 0;
-      }
-
+      .section-title,
       .about-section .section-title {
-        margin-bottom: 18px;
-        color: var(--navy);
+        font-size: 27px;
+        line-height: 1.15;
+        margin-bottom: 17px;
       }
 
-      .about-section .section-text {
-        color: var(--text);
+      .section-text {
+        font-size: 14px;
+        line-height: 1.75;
+      }
+
+      /* MOBILE ABOUT */
+      .about-panel {
+        padding: 0;
+      }
+
+      .about-section .row {
+        --bs-gutter-y: 2rem;
       }
 
       .about-copy {
-        margin-bottom: 15px;
+        margin-bottom: 14px;
       }
 
       .about-divider {
-        margin: 28px 0;
-        background: rgba(11, 30, 61, 0.14);
+        margin: 27px 0;
       }
 
       .about-features {
         grid-template-columns: 1fr 1fr;
-        gap: 25px 20px;
-      }
-
-      .about-feature {
-        padding: 0;
-      }
-
-      .about-feature:hover {
-        transform: none;
+        gap: 22px 18px;
       }
 
       .about-feature h4 {
-        font-size: 10px;
-        font-weight: 700;
-        color: var(--navy);
+        font-size: 9.5px;
+        line-height: 1.45;
       }
 
+      /* MOBILE SERVICE CARDS / IMAGES */
+      .service-image {
+        height: auto;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+      }
 
-      /* -------------------------
-         MOBILE SERVICES
-      ------------------------- */
+      .service-content {
+        padding: 21px 19px 22px;
+      }
 
       .service-content h3 {
-        font-size: 18px;
-        font-weight: 700;
+        font-size: 17px;
       }
 
+      .service-content p {
+        font-size: 13px;
+        line-height: 1.65;
+      }
 
-      /* -------------------------
-         MOBILE WHY
-      ------------------------- */
+      /* MOBILE WHY */
+      .why-card {
+        padding: 24px 21px;
+      }
 
       .why-card h3 {
-        font-size: 17px;
-        font-weight: 600;
+        font-size: 16px;
       }
 
-
-      /* -------------------------
-         MOBILE PROCESS
-      ------------------------- */
-
-      .process-card h3 {
-        font-size: 17px;
-        font-weight: 600;
+      .why-card p {
+        font-size: 13px;
       }
 
-
-      /* -------------------------
-         MOBILE MOVING ASSISTANCE
-      ------------------------- */
-
+      /* MOBILE MOVING ASSISTANCE */
       .highlight-section {
-        padding: 70px 0;
+        padding: 65px 0;
       }
 
       .highlight-section .section-heading {
-        margin-bottom: 45px;
+        margin-bottom: 42px;
       }
 
       .highlight-section .section-title {
-        font-size: 29px;
+        font-size: 28px;
       }
 
       .highlight-section .section-heading .section-text {
-        font-size: 14px;
+        font-size: 13.5px;
         line-height: 1.7;
       }
 
@@ -1721,107 +2055,297 @@
         gap: 0;
       }
 
-      /* Vertical connecting line */
-
       .moving-process::before {
-        top: 32px;
-        bottom: 32px;
-        left: 31px;
-        right: auto;
-
+        top: 30px;
+        bottom: 30px;
+        left: 29px;
         width: 2px;
-        height: auto;
       }
 
       .moving-step {
         display: grid;
-        grid-template-columns: 64px 1fr;
-        column-gap: 20px;
-
+        grid-template-columns: 58px minmax(0, 1fr);
+        column-gap: 17px;
         text-align: left;
-
-        padding: 0 0 32px;
-        background: transparent;
-      }
-
-      .moving-step:last-child {
-        padding-bottom: 0;
+        padding: 0 0 29px;
       }
 
       .moving-icon {
-        grid-column: 1;
-        grid-row: 1 / span 2;
-
-        margin: 0;
-
-        width: 64px;
-        height: 64px;
-
-        border-color: var(--light);
+        width: 58px;
+        height: 58px;
+        border-width: 4px;
       }
 
       .moving-step h3 {
-        margin: 8px 0 5px;
-        font-size: 17px;
-        font-weight: 600;
+        margin: 5px 0 5px;
+        font-size: 16px;
       }
 
       .moving-step p {
-        font-size: 13px;
-        line-height: 1.55;
+        font-size: 12.5px;
+        line-height: 1.6;
       }
 
-
-      /* -------------------------
-         MOBILE CTA
-      ------------------------- */
+      /* MOBILE CTA */
+      .cta-section {
+        min-height: 390px;
+      }
 
       .cta-content h2 {
-        font-size: 34px;
-        font-weight: 700;
+        font-size: 31px;
         line-height: 1.1;
       }
 
-
-      /* -------------------------
-         MOBILE CONTACT
-      ------------------------- */
-
-      .contact-form {
-        padding: 25px 20px;
-        margin-top: 35px;
+      .cta-content p {
+        font-size: 13.5px;
+        line-height: 1.7;
       }
 
-      .contact-form h3 {
-        font-size: 21px;
-        font-weight: 700;
+      /* MOBILE REVIEWS / FAQ */
+      .review-card {
+        padding: 24px 20px;
       }
 
-      .footer-buttons {
-        max-width: 300px;
+      .accordion-button {
+        padding: 17px 16px;
+        font-size: 14px;
+        line-height: 1.4;
+      }
+
+      .accordion-body {
+        padding: 16px;
+        font-size: 13px;
+        line-height: 1.7;
+      }
+
+      /* MOBILE CONTACT */
+      .contact-layout {
+        text-align: center;
+      }
+
+      .contact-info-column {
+        align-items: center;
+      }
+
+      .contact-info-card {
+        width: 100%;
+        padding: 21px 18px;
+        text-align: left;
+      }
+
+      .contact-info-item {
+        gap: 12px;
+        margin-bottom: 17px;
       }
 
       .contact-icon {
-        width: 46px;
-        height: 46px;
+        width: 44px;
+        height: 44px;
       }
 
       .contact-icon [data-lucide] {
-        width: 19px;
-        height: 19px;
+        width: 18px;
+        height: 18px;
       }
 
-
-      /* Strong but smooth mobile reveal */
-
-      .scroll-reveal {
-        transform: translateY(35px);
-        transition-duration: 0.7s;
+      .contact-info-item h4 {
+        font-size: 11px;
       }
 
-      .scroll-reveal-small {
-        transform: translateY(30px) scale(0.98);
-        transition-duration: 0.65s;
+      .contact-info-item a,
+      .contact-info-item p {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+      }
+
+      .contact-form-column {
+        width: 100%;
+      }
+
+      .contact-form {
+        width: 100%;
+        padding: 23px 17px;
+        margin-top: 27px;
+        border-radius: 8px;
+      }
+
+      .contact-form h3 {
+        font-size: 20px;
+        margin-bottom: 21px;
+      }
+
+      .contact-form .row {
+        --bs-gutter-x: .75rem;
+        --bs-gutter-y: .75rem;
+      }
+
+      .form-label {
+        font-size: 11px;
+        margin-bottom: 6px;
+      }
+
+      .form-control,
+      .form-select {
+        min-height: 48px;
+        padding: 11px 12px;
+        font-size: 13px;
+      }
+
+      textarea.form-control {
+        min-height: 112px;
+      }
+
+      /* 3-STEP QUOTE FORM */
+      .quote-progress {
+        gap: 4px;
+        margin-bottom: 22px;
+      }
+
+      .quote-progress-item {
+        gap: 4px;
+        font-size: 8px;
+        letter-spacing: .02em;
+        white-space: nowrap;
+      }
+
+      .quote-progress-item strong {
+        display: none;
+      }
+
+      .quote-progress-item span {
+        width: 28px;
+        height: 28px;
+        flex: 0 0 28px;
+      }
+
+      .quote-progress-line {
+        min-width: 7px;
+      }
+
+      .quote-step-heading {
+        margin-bottom: 19px;
+      }
+
+      .quote-step-heading h4 {
+        font-size: 18px;
+        line-height: 1.3;
+      }
+
+      .quote-step-heading p {
+        font-size: 11.5px;
+        line-height: 1.6;
+      }
+
+      .quote-check-grid {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .quote-check {
+        min-height: 48px;
+        padding: 10px 11px;
+        font-size: 11.5px;
+      }
+
+      .quote-check input {
+        width: 17px;
+        height: 17px;
+      }
+
+      .quote-step-actions {
+        flex-direction: column-reverse;
+        gap: 9px;
+        margin-top: 21px;
+      }
+
+      .quote-step-actions .btn-main,
+      .quote-step-actions .btn-outline-main {
+        width: 100%;
+        min-height: 50px;
+        flex: none;
+      }
+
+      .quote-next {
+        min-height: 50px;
+        margin-top: 20px;
+      }
+
+      .quote-note {
+        font-size: 9.5px;
+        line-height: 1.55;
+      }
+
+      /* MOBILE FOOTER */
+      footer {
+        padding-top: 45px;
+      }
+
+      .footer-main {
+        padding-bottom: 34px;
+      }
+
+      .footer-main .row {
+        --bs-gutter-y: 2.3rem;
+      }
+
+      .footer-brand-block {
+        max-width: 100%;
+      }
+
+      .footer-brand {
+        font-size: 25px;
+        line-height: 1.15;
+      }
+
+      .footer-tagline {
+        font-size: 9.5px;
+        letter-spacing: 1.5px;
+      }
+
+      .footer-description {
+        font-size: 12.5px;
+        line-height: 1.75;
+        margin-top: 17px;
+      }
+
+      .footer-heading {
+        margin-bottom: 17px;
+      }
+
+      .footer-links li {
+        margin-bottom: 10px;
+      }
+
+      .footer-links a {
+        font-size: 12px;
+        min-height: 32px;
+      }
+
+      .footer-buttons {
+        width: 100%;
+        max-width: 100%;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 21px;
+      }
+
+      .footer-btn {
+        width: 100%;
+        min-height: 45px;
+      }
+
+      .footer-bottom {
+        padding: 18px 13px 21px;
+        font-size: 9.5px;
+        line-height: 1.7;
+      }
+
+      /* FLOATING CALL BUTTON */
+      .floating-call {
+        width: 52px;
+        height: 52px;
+        right: 14px;
+        bottom: 14px;
       }
 
     }
@@ -1829,77 +2353,84 @@
 
     @media (max-width: 380px) {
 
-      .brand-main {
-        font-size: 14px;
+      .navbar-logo {
+        width: 165px;
+        height: 58px;
       }
 
-      .brand-sub {
-        font-size: 8px;
-      }
-
-      .brand-truck {
-        width: 34px;
-        height: 36px;
-        padding-right: 9px;
-      }
-
-      .brand-truck [data-lucide] {
-        width: 25px;
-        height: 25px;
+      .professional-navbar .container {
+        min-height: 62px;
       }
 
       .hero {
-        min-height: 700px;
+        min-height: 690px;
         background-position: 64% center;
       }
 
       .hero-content {
-        padding-top: 95px;
-        padding-bottom: 125px;
+        padding-top: 94px;
+        padding-bottom: 138px;
       }
 
       .hero h1 {
-        font-size: 33px;
+        font-size: 32px;
       }
 
       .hero-description {
-        font-size: 13.5px;
+        font-size: 13px;
+      }
+
+      .hero-buttons {
+        gap: 8px;
       }
 
       .btn-main,
       .btn-outline-main {
-        font-size: 12px;
-        min-height: 55px;
-        padding: 10px 8px;
+        min-height: 52px;
+        padding: 9px 7px;
+        font-size: 10.5px;
       }
 
-      .hero-bottom-inner {
-        font-size: 8.5px;
-        gap: 7px 4px;
+      .hero-service {
+        font-size: 8px;
+        padding-left: 5px;
+        padding-right: 5px;
       }
 
       .section-title {
-        font-size: 26px;
+        font-size: 25px;
       }
 
       .highlight-section .section-title {
-        font-size: 28px;
+        font-size: 27px;
       }
 
       .moving-step {
-        column-gap: 16px;
+        grid-template-columns: 54px minmax(0, 1fr);
+        column-gap: 14px;
       }
 
-      .moving-step h3 {
-        font-size: 17px;
+      .moving-process::before {
+        left: 27px;
       }
 
-      .moving-step p {
-        font-size: 12.5px;
+      .moving-icon {
+        width: 54px;
+        height: 54px;
+      }
+
+      .quote-progress-item span {
+        width: 26px;
+        height: 26px;
+        flex-basis: 26px;
+      }
+
+      .contact-form {
+        padding-left: 14px;
+        padding-right: 14px;
       }
 
     }
-
 
     /* =========================================================
        REDUCED MOTION
@@ -1943,27 +2474,17 @@
 
     <div class="container">
 
-      <a class="navbar-brand" href="#home">
+      <a
+        class="navbar-brand logo-brand"
+        href="#home"
+        aria-label="SSS Furniture Removals"
+      >
 
-        <div class="brand-area">
-
-          <div class="brand-truck">
-            <i data-lucide="truck"></i>
-          </div>
-
-          <div class="brand-text">
-
-            <div class="brand-main">
-              SSS FURNITURE
-            </div>
-
-            <div class="brand-sub">
-              REMOVALS
-            </div>
-
-          </div>
-
-        </div>
+        <img
+          src="sss-logo-original.jpeg"
+          alt="SSS Furniture Removals"
+          class="navbar-logo"
+        >
 
       </a>
 
@@ -2146,25 +2667,19 @@
 
         <div class="hero-bottom-inner">
 
-          <div>
+          <div class="hero-service">
             <span>Household Moves</span>
           </div>
 
-          <div>•</div>
-
-          <div>
+          <div class="hero-service">
             <span>Office Relocations</span>
           </div>
 
-          <div>•</div>
-
-          <div>
-            <span>Packing & Wrapping</span>
+          <div class="hero-service">
+            <span>Packing &amp; Wrapping</span>
           </div>
 
-          <div>•</div>
-
-          <div>
+          <div class="hero-service">
             <span>Nationwide Moves</span>
           </div>
 
@@ -2181,7 +2696,10 @@
        ABOUT
   ======================================================== -->
 
-  <section class="about-section section-padding" id="about">
+  <section
+    class="about-section section-padding"
+    id="about"
+  >
 
     <div class="container">
 
@@ -2251,9 +2769,7 @@
           <div class="about-feature">
 
             <div class="about-feature-icon">
-
               <i data-lucide="package"></i>
-
             </div>
 
             <h4>
@@ -2266,9 +2782,7 @@
           <div class="about-feature">
 
             <div class="about-feature-icon">
-
               <i data-lucide="shield-check"></i>
-
             </div>
 
             <h4>
@@ -2281,9 +2795,7 @@
           <div class="about-feature">
 
             <div class="about-feature-icon">
-
               <i data-lucide="truck"></i>
-
             </div>
 
             <h4>
@@ -2296,9 +2808,7 @@
           <div class="about-feature">
 
             <div class="about-feature-icon">
-
               <i data-lucide="map"></i>
-
             </div>
 
             <h4>
@@ -2320,7 +2830,10 @@
        SERVICES
   ======================================================== -->
 
-  <section class="services-section section-padding" id="services">
+  <section
+    class="services-section section-padding"
+    id="services"
+  >
 
     <div class="container">
 
@@ -2351,8 +2864,6 @@
       <div class="row g-4">
 
 
-        <!-- SERVICE 1 -->
-
         <div class="col-md-6 col-lg-4 scroll-reveal-small scroll-stagger">
 
           <div class="service-card">
@@ -2366,9 +2877,7 @@
             <div class="service-content">
 
               <div class="service-icon">
-
                 <i data-lucide="house"></i>
-
               </div>
 
               <h3>
@@ -2388,8 +2897,6 @@
         </div>
 
 
-        <!-- SERVICE 2 -->
-
         <div class="col-md-6 col-lg-4 scroll-reveal-small scroll-stagger">
 
           <div class="service-card">
@@ -2403,9 +2910,7 @@
             <div class="service-content">
 
               <div class="service-icon">
-
                 <i data-lucide="building-2"></i>
-
               </div>
 
               <h3>
@@ -2425,8 +2930,6 @@
         </div>
 
 
-        <!-- SERVICE 3 -->
-
         <div class="col-md-6 col-lg-4 scroll-reveal-small scroll-stagger">
 
           <div class="service-card">
@@ -2440,9 +2943,7 @@
             <div class="service-content">
 
               <div class="service-icon">
-
                 <i data-lucide="route"></i>
-
               </div>
 
               <h3>
@@ -2461,8 +2962,6 @@
         </div>
 
 
-        <!-- SERVICE 4 -->
-
         <div class="col-md-6 col-lg-4 scroll-reveal-small scroll-stagger">
 
           <div class="service-card">
@@ -2476,9 +2975,7 @@
             <div class="service-content">
 
               <div class="service-icon">
-
                 <i data-lucide="package"></i>
-
               </div>
 
               <h3>
@@ -2498,8 +2995,6 @@
         </div>
 
 
-        <!-- SERVICE 5 -->
-
         <div class="col-md-6 col-lg-4 scroll-reveal-small scroll-stagger">
 
           <div class="service-card">
@@ -2513,13 +3008,11 @@
             <div class="service-content">
 
               <div class="service-icon">
-
                 <i data-lucide="package-open"></i>
-
               </div>
 
               <h3>
-                Packing & Wrapping
+                Packing &amp; Wrapping
               </h3>
 
               <p>
@@ -2535,8 +3028,6 @@
         </div>
 
 
-        <!-- SERVICE 6 -->
-
         <div class="col-md-6 col-lg-4 scroll-reveal-small scroll-stagger">
 
           <div class="service-card">
@@ -2550,9 +3041,7 @@
             <div class="service-content">
 
               <div class="service-icon">
-
                 <i data-lucide="truck"></i>
-
               </div>
 
               <h3>
@@ -2631,9 +3120,7 @@
           <div class="why-card">
 
             <div class="why-icon">
-
               <i data-lucide="shield-check"></i>
-
             </div>
 
             <h3>
@@ -2655,9 +3142,7 @@
           <div class="why-card">
 
             <div class="why-icon">
-
               <i data-lucide="clock-3"></i>
-
             </div>
 
             <h3>
@@ -2679,9 +3164,7 @@
           <div class="why-card">
 
             <div class="why-icon">
-
               <i data-lucide="users"></i>
-
             </div>
 
             <h3>
@@ -2703,9 +3186,7 @@
           <div class="why-card">
 
             <div class="why-icon">
-
               <i data-lucide="map-pin"></i>
-
             </div>
 
             <h3>
@@ -2715,134 +3196,6 @@
             <p>
               Based in Secunda, Mpumalanga and available for
               moves across South Africa.
-            </p>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- =======================================================
-       PROCESS
-  ======================================================== -->
-
-  <section class="process-section section-padding">
-
-    <div class="container">
-
-      <div class="text-center mb-5 scroll-reveal">
-
-        <div class="section-label">
-          Our Process
-        </div>
-
-        <h2 class="section-title">
-          A Simple Way To <span>Move.</span>
-        </h2>
-
-        <p
-          class="section-text mx-auto"
-          style="max-width:700px;"
-        >
-
-          We make the moving process straightforward, from your
-          first enquiry through to delivery.
-
-        </p>
-
-      </div>
-
-
-      <div class="row g-4">
-
-
-        <div class="col-md-6 col-lg-3 scroll-reveal-small scroll-stagger">
-
-          <div class="process-card">
-
-            <div class="process-number">
-              01
-            </div>
-
-            <h3>
-              Request A Quote
-            </h3>
-
-            <p>
-              Tell us where you're moving from, where you're going
-              and what needs to be moved.
-            </p>
-
-          </div>
-
-        </div>
-
-
-        <div class="col-md-6 col-lg-3 scroll-reveal-small scroll-stagger">
-
-          <div class="process-card">
-
-            <div class="process-number">
-              02
-            </div>
-
-            <h3>
-              Plan Your Move
-            </h3>
-
-            <p>
-              We discuss your requirements and help organise the
-              details of your move.
-            </p>
-
-          </div>
-
-        </div>
-
-
-        <div class="col-md-6 col-lg-3 scroll-reveal-small scroll-stagger">
-
-          <div class="process-card">
-
-            <div class="process-number">
-              03
-            </div>
-
-            <h3>
-              Pack & Move
-            </h3>
-
-            <p>
-              We wrap, pack, load and transport your belongings
-              with care.
-            </p>
-
-          </div>
-
-        </div>
-
-
-        <div class="col-md-6 col-lg-3 scroll-reveal-small scroll-stagger">
-
-          <div class="process-card">
-
-            <div class="process-number">
-              04
-            </div>
-
-            <h3>
-              Safe Delivery
-            </h3>
-
-            <p>
-              Your belongings are unloaded at your destination,
-              completing your move.
             </p>
 
           </div>
@@ -2889,14 +3242,10 @@
       <div class="moving-process scroll-reveal">
 
 
-        <!-- WRAPPING -->
-
         <div class="moving-step">
 
           <div class="moving-icon">
-
             <i data-lucide="package-open"></i>
-
           </div>
 
           <h3>
@@ -2910,14 +3259,10 @@
         </div>
 
 
-        <!-- PACKING -->
-
         <div class="moving-step">
 
           <div class="moving-icon">
-
             <i data-lucide="package"></i>
-
           </div>
 
           <h3>
@@ -2931,14 +3276,10 @@
         </div>
 
 
-        <!-- LOADING -->
-
         <div class="moving-step">
 
           <div class="moving-icon">
-
             <i data-lucide="container"></i>
-
           </div>
 
           <h3>
@@ -2952,14 +3293,10 @@
         </div>
 
 
-        <!-- TRANSPORT -->
-
         <div class="moving-step">
 
           <div class="moving-icon">
-
             <i data-lucide="truck"></i>
-
           </div>
 
           <h3>
@@ -2973,14 +3310,10 @@
         </div>
 
 
-        <!-- UNLOADING -->
-
         <div class="moving-step">
 
           <div class="moving-icon">
-
             <i data-lucide="package-check"></i>
-
           </div>
 
           <h3>
@@ -3069,7 +3402,10 @@
        REVIEWS
   ======================================================== -->
 
-  <section class="reviews-section section-padding" id="reviews">
+  <section
+    class="reviews-section section-padding"
+    id="reviews"
+  >
 
     <div class="container">
 
@@ -3098,8 +3434,6 @@
 
       <div class="row g-4">
 
-
-        <!-- REVIEW 1 -->
 
         <div class="col-lg-4 scroll-reveal-small scroll-stagger">
 
@@ -3131,8 +3465,6 @@
         </div>
 
 
-        <!-- REVIEW 2 -->
-
         <div class="col-lg-4 scroll-reveal-small scroll-stagger">
 
           <div class="review-card">
@@ -3161,8 +3493,6 @@
 
         </div>
 
-
-        <!-- REVIEW 3 -->
 
         <div class="col-lg-4 scroll-reveal-small scroll-stagger">
 
@@ -3226,7 +3556,10 @@
 
         <div class="col-lg-9">
 
-          <div class="accordion" id="faqAccordion">
+          <div
+            class="accordion"
+            id="faqAccordion"
+          >
 
 
             <div class="accordion-item scroll-reveal-small">
@@ -3428,16 +3761,21 @@
        CONTACT
   ======================================================== -->
 
-  <section class="contact-section section-padding" id="contact">
+  <section
+    class="contact-section section-padding"
+    id="contact"
+  >
 
     <div class="container">
 
-      <div class="row g-5 align-items-start">
+      <div
+        class="row g-5 align-items-center justify-content-center contact-layout"
+      >
 
 
-        <!-- CONTACT INFORMATION -->
-
-        <div class="col-lg-5 scroll-reveal">
+        <div
+          class="col-lg-5 col-xl-5 scroll-reveal contact-info-column"
+        >
 
           <div class="section-label">
             Get In Touch
@@ -3469,9 +3807,7 @@
             <div class="contact-info-item">
 
               <div class="contact-icon">
-
                 <i data-lucide="phone"></i>
-
               </div>
 
               <div>
@@ -3492,9 +3828,7 @@
             <div class="contact-info-item">
 
               <div class="contact-icon">
-
                 <i data-lucide="smartphone"></i>
-
               </div>
 
               <div>
@@ -3515,9 +3849,7 @@
             <div class="contact-info-item">
 
               <div class="contact-icon">
-
                 <i data-lucide="mail"></i>
-
               </div>
 
               <div>
@@ -3538,9 +3870,7 @@
             <div class="contact-info-item">
 
               <div class="contact-icon">
-
                 <i data-lucide="map-pin"></i>
-
               </div>
 
               <div>
@@ -3550,10 +3880,8 @@
                 </h4>
 
                 <p>
-
                   Detroit Crescent, Ext 53,<br>
                   Secunda, South Africa
-
                 </p>
 
               </div>
@@ -3564,9 +3892,7 @@
             <div class="contact-info-item">
 
               <div class="contact-icon">
-
                 <i data-lucide="clock-3"></i>
-
               </div>
 
               <div>
@@ -3576,10 +3902,8 @@
                 </h4>
 
                 <p>
-
                   Monday – Friday<br>
                   08:00 – 17:00
-
                 </p>
 
               </div>
@@ -3590,9 +3914,7 @@
             <div class="contact-info-item">
 
               <div class="contact-icon">
-
                 <i data-lucide="truck"></i>
-
               </div>
 
               <div>
@@ -3602,7 +3924,7 @@
                 </h4>
 
                 <p>
-                  Secunda, Mpumalanga & Nationwide
+                  Secunda, Mpumalanga &amp; Nationwide
                 </p>
 
               </div>
@@ -3615,9 +3937,9 @@
         </div>
 
 
-        <!-- CONTACT FORM -->
-
-        <div class="col-lg-7 scroll-reveal">
+        <div
+          class="col-lg-7 col-xl-6 scroll-reveal contact-form-column"
+        >
 
           <div class="contact-form">
 
@@ -3629,191 +3951,202 @@
             <form
               action="https://formspree.io/f/xjyvaqky"
               method="POST"
+              class="multi-step-form"
+              id="quoteForm"
             >
 
               <input
                 type="hidden"
                 name="subject"
-                value="Furniture Removal Quote Request - {{ name }}"
+                value="Furniture Removal Quote Request"
               >
 
+              <div class="quote-progress" aria-label="Quote request progress">
+                <div class="quote-progress-item active" data-progress="1">
+                  <span>01</span>
+                  <strong>Your Move</strong>
+                </div>
+                <div class="quote-progress-line"></div>
+                <div class="quote-progress-item" data-progress="2">
+                  <span>02</span>
+                  <strong>Move Details</strong>
+                </div>
+                <div class="quote-progress-line"></div>
+                <div class="quote-progress-item" data-progress="3">
+                  <span>03</span>
+                  <strong>Your Details</strong>
+                </div>
+              </div>
 
-              <div class="row g-3">
-
-
-                <div class="col-md-6">
-
-                  <label class="form-label">
-                    Your Name
-                  </label>
-
-                  <input
-                    type="text"
-                    class="form-control"
-                    id="name"
-                    name="name"
-                    placeholder="Your full name"
-                    required
-                  >
-
+              <div class="quote-step active" data-step="1">
+                <div class="quote-step-heading">
+                  <span>STEP 1</span>
+                  <h4>Tell us about your move</h4>
+                  <p>Start with the basics so we know where the move is going and when.</p>
                 </div>
 
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="movingFrom">Moving From *</label>
+                    <input type="text" class="form-control" id="movingFrom" name="moving_from" placeholder="Suburb / City" required>
+                  </div>
 
-                <div class="col-md-6">
+                  <div class="col-md-6">
+                    <label class="form-label" for="movingTo">Moving To *</label>
+                    <input type="text" class="form-control" id="movingTo" name="moving_to" placeholder="Suburb / City" required>
+                  </div>
 
-                  <label class="form-label">
-                    Phone Number
-                  </label>
+                  <div class="col-md-7">
+                    <label class="form-label" for="movingDate">Preferred Moving Date *</label>
+                    <input type="date" class="form-control" id="movingDate" name="moving_date" required>
+                  </div>
 
-                  <input
-                    type="tel"
-                    class="form-control"
-                    id="phone"
-                    name="phone"
-                    placeholder="Your phone number"
-                    required
-                  >
+                  <div class="col-md-5">
+                    <label class="form-label" for="dateFlexible">Is Your Date Flexible?</label>
+                    <select class="form-select" id="dateFlexible" name="date_flexible">
+                      <option value="No" selected>No</option>
+                      <option value="Yes">Yes</option>
+                    </select>
+                  </div>
 
+                  <div class="col-12">
+                    <label class="form-label" for="propertyType">What Are We Moving? *</label>
+                    <select class="form-select" id="propertyType" name="property_type" required>
+                      <option value="" selected disabled>Select an option</option>
+                      <option>Household Move</option>
+                      <option>Apartment / Flat</option>
+                      <option>Office Relocation</option>
+                      <option>Furniture Only</option>
+                      <option>Other</option>
+                    </select>
+                  </div>
                 </div>
 
+                <button type="button" class="quote-next btn-main">
+                  Continue to Move Details
+                  <i data-lucide="arrow-right"></i>
+                </button>
+              </div>
 
-                <div class="col-12">
-
-                  <label class="form-label">
-                    Email Address
-                  </label>
-
-                  <input
-                    type="email"
-                    class="form-control"
-                    id="email"
-                    name="email"
-                    placeholder="Your email address"
-                  >
-
+              <div class="quote-step" data-step="2">
+                <div class="quote-step-heading">
+                  <span>STEP 2</span>
+                  <h4>Give us the details</h4>
+                  <p>These details help us understand the size and requirements of your move.</p>
                 </div>
 
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="rooms">Approx. Number of Rooms</label>
+                    <select class="form-select" id="rooms" name="number_of_rooms">
+                      <option value="Not specified" selected>Not specified</option>
+                      <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+                    </select>
+                  </div>
 
-                <div class="col-md-6">
+                  <div class="col-md-6">
+                    <label class="form-label" for="floor">Pickup / Delivery Access</label>
+                    <select class="form-select" id="floor" name="access">
+                      <option value="Ground floor" selected>Ground floor</option>
+                      <option>Stairs</option>
+                      <option>Lift available</option>
+                      <option>Mixed / multiple floors</option>
+                      <option>Not sure</option>
+                    </select>
+                  </div>
 
-                  <label class="form-label">
-                    Moving From
-                  </label>
+                  <div class="col-12">
+                    <label class="form-label">Services You Need</label>
+                    <div class="quote-check-grid">
+                      <label class="quote-check"><input type="checkbox" name="services[]" value="Packing"><span>Packing</span></label>
+                      <label class="quote-check"><input type="checkbox" name="services[]" value="Wrapping"><span>Wrapping</span></label>
+                      <label class="quote-check"><input type="checkbox" name="services[]" value="Loading"><span>Loading</span></label>
+                      <label class="quote-check"><input type="checkbox" name="services[]" value="Transport"><span>Transport</span></label>
+                      <label class="quote-check"><input type="checkbox" name="services[]" value="Unloading"><span>Unloading</span></label>
+                      <label class="quote-check"><input type="checkbox" name="services[]" value="Full moving service"><span>Full Moving Service</span></label>
+                    </div>
+                  </div>
 
-                  <input
-                    type="text"
-                    class="form-control"
-                    id="movingFrom"
-                    name="movingFrom"
-                    placeholder="Current location"
-                    required
-                  >
+                  <div class="col-12">
+                    <label class="form-label">What Needs To Be Moved?</label>
+                    <div class="quote-check-grid">
+                      <label class="quote-check"><input type="checkbox" name="items[]" value="Household furniture"><span>Household Furniture</span></label>
+                      <label class="quote-check"><input type="checkbox" name="items[]" value="Office furniture"><span>Office Furniture</span></label>
+                      <label class="quote-check"><input type="checkbox" name="items[]" value="Appliances"><span>Appliances</span></label>
+                      <label class="quote-check"><input type="checkbox" name="items[]" value="Fragile items"><span>Fragile Items</span></label>
+                      <label class="quote-check"><input type="checkbox" name="items[]" value="Heavy items"><span>Heavy Items</span></label>
+                      <label class="quote-check"><input type="checkbox" name="items[]" value="Other"><span>Other</span></label>
+                    </div>
+                  </div>
 
+                  <div class="col-12">
+                    <label class="form-label" for="message">Anything Else We Should Know?</label>
+                    <textarea class="form-control" id="message" name="message" rows="4" placeholder="For example: parking restrictions, large furniture, special items, access problems or anything else that may help us prepare your quote."></textarea>
+                  </div>
                 </div>
 
-
-                <div class="col-md-6">
-
-                  <label class="form-label">
-                    Moving To
-                  </label>
-
-                  <input
-                    type="text"
-                    class="form-control"
-                    id="movingTo"
-                    name="movingTo"
-                    placeholder="Destination"
-                    required
-                  >
-
-                </div>
-
-
-                <div class="col-12">
-
-                  <label class="form-label">
-                    What Do You Need Moved?
-                  </label>
-
-                  <select
-                    class="form-select"
-                    id="moveType"
-                    name="moveType"
-                    required
-                  >
-
-                    <option
-                      value=""
-                      selected
-                      disabled
-                    >
-                      Select an option
-                    </option>
-
-                    <option>
-                      Household Furniture
-                    </option>
-
-                    <option>
-                      Office Furniture
-                    </option>
-
-                    <option>
-                      Full Household Move
-                    </option>
-
-                    <option>
-                      Furniture Only
-                    </option>
-
-                    <option>
-                      Packing & Wrapping
-                    </option>
-
-                    <option>
-                      Other
-                    </option>
-
-                  </select>
-
-                </div>
-
-
-                <div class="col-12">
-
-                  <label class="form-label">
-                    Tell Us About Your Move
-                  </label>
-
-                  <textarea
-                    class="form-control"
-                    id="message"
-                    name="message"
-                    rows="5"
-                    placeholder="Please tell us about the items you need moved, preferred moving date, number of rooms, etc."
-                  ></textarea>
-
-                </div>
-
-
-                <div class="col-12">
-
-                  <button
-                    type="submit"
-                    class="btn-main w-100"
-                  >
-
-                    <i data-lucide="send"></i>
-
-                    <span class="ms-2">
-                      Request My Quote
-                    </span>
-
+                <div class="quote-step-actions">
+                  <button type="button" class="quote-back btn-outline-main">
+                    <i data-lucide="arrow-left"></i>
+                    Back
                   </button>
+                  <button type="button" class="quote-next btn-main">
+                    Continue to Your Details
+                    <i data-lucide="arrow-right"></i>
+                  </button>
+                </div>
+              </div>
 
+              <div class="quote-step" data-step="3">
+                <div class="quote-step-heading">
+                  <span>STEP 3</span>
+                  <h4>How can we contact you?</h4>
+                  <p>Almost done. We only need your contact details so we can get back to you with your quote.</p>
                 </div>
 
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="name">Full Name *</label>
+                    <input type="text" class="form-control" id="name" name="name" placeholder="Your full name" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="company">Company / Business</label>
+                    <input type="text" class="form-control" id="company" name="company" placeholder="Optional for office moves">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="phone">Phone Number *</label>
+                    <input type="tel" class="form-control" id="phone" name="phone" placeholder="Your phone number" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="email">Email Address *</label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="Your email address" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="contactPreference">Preferred Contact Method</label>
+                    <select class="form-select" id="contactPreference" name="preferred_contact">
+                      <option>Phone</option>
+                      <option>Email</option>
+                      <option>Either</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="quote-step-actions">
+                  <button type="button" class="quote-back btn-outline-main">
+                    <i data-lucide="arrow-left"></i>
+                    Back
+                  </button>
+                  <button type="submit" class="btn-main quote-submit">
+                    <i data-lucide="send"></i>
+                    Request My Free Quote
+                  </button>
+                </div>
+
+                <p class="quote-note">By submitting this form, you are requesting a quote. We will contact you to discuss the move and confirm the details.</p>
               </div>
 
             </form>
@@ -3837,174 +4170,100 @@
 
     <div class="container">
 
-      <div class="row g-5">
+      <div class="footer-main">
+
+        <div class="row g-5 align-items-start">
+
+          <div class="col-md-7 col-lg-7 scroll-reveal">
+
+            <div class="footer-brand-block">
+
+              <div class="footer-brand">
+                SSS <span>FURNITURE</span>
+              </div>
+
+              <div class="footer-tagline">
+                Furniture Removals
+              </div>
+
+              <p class="footer-description">
+                Professional furniture removals based in Secunda,
+                Mpumalanga. We wrap, pack, move and unload with care,
+                providing moving services nationwide.
+              </p>
 
 
-        <div class="col-lg-5 scroll-reveal">
+              <div class="footer-buttons">
 
-          <div class="footer-brand">
-            SSS <span>FURNITURE</span>
-          </div>
+                <a
+                  href="tel:+27664316228"
+                  class="footer-btn footer-btn-call"
+                >
 
-          <div style="
-            color:var(--yellow);
-            font-size:11px;
-            font-weight:800;
-            letter-spacing:1.5px;
-            margin-top:5px;
-          ">
+                  <i data-lucide="phone"></i>
 
-            REMOVALS
+                  Call 066 431 6228
 
-          </div>
+                </a>
 
 
-          <p class="footer-description">
+                <a
+                  href="mailto:sssmovers.countrywide@gmail.com"
+                  class="footer-btn footer-btn-email"
+                >
 
-            Professional furniture removals based in Secunda,
-            Mpumalanga. We wrap, pack, move and unload with care,
-            providing moving services nationwide.
+                  <i data-lucide="mail"></i>
 
-          </p>
+                  Email Us
 
+                </a>
 
-          <div class="footer-buttons">
+              </div>
 
-            <a
-              href="tel:+27664316228"
-              class="footer-btn footer-btn-call"
-            >
-
-              <i data-lucide="phone"></i>
-
-              Call 066 431 6228
-
-            </a>
-
-
-            <a
-              href="mailto:sssmovers.countrywide@gmail.com"
-              class="footer-btn footer-btn-email"
-            >
-
-              <i data-lucide="mail"></i>
-
-              Email Us
-
-            </a>
-
-          </div>
-
-        </div>
-
-
-        <div class="col-sm-6 col-lg-3 scroll-reveal">
-
-          <div class="footer-heading">
-            Quick Links
-          </div>
-
-          <ul class="footer-links">
-
-            <li>
-              <a href="#home">
-                Home
-              </a>
-            </li>
-
-            <li>
-              <a href="#about">
-                About Us
-              </a>
-            </li>
-
-            <li>
-              <a href="#services">
-                Services
-              </a>
-            </li>
-
-            <li>
-              <a href="#reviews">
-                Customer Reviews
-              </a>
-            </li>
-
-            <li>
-              <a href="#contact">
-                Contact Us
-              </a>
-            </li>
-
-          </ul>
-
-        </div>
-
-
-        <div class="col-sm-6 col-lg-4 scroll-reveal">
-
-          <div class="footer-heading">
-            Contact Details
-          </div>
-
-
-          <div class="footer-contact-item">
-
-            <i data-lucide="phone"></i>
-
-            <a href="tel:+27664316228">
-              066 431 6228
-            </a>
+            </div>
 
           </div>
 
 
-          <div class="footer-contact-item">
+          <div class="col-md-5 col-lg-5 scroll-reveal">
 
-            <i data-lucide="smartphone"></i>
+            <div class="footer-heading">
+              Quick Links
+            </div>
 
-            <a href="tel:+27658726032">
-              065 872 6032
-            </a>
+            <ul class="footer-links">
 
-          </div>
+              <li>
+                <a href="#home">
+                  Home
+                </a>
+              </li>
 
+              <li>
+                <a href="#about">
+                  About Us
+                </a>
+              </li>
 
-          <div class="footer-contact-item">
+              <li>
+                <a href="#services">
+                  Services
+                </a>
+              </li>
 
-            <i data-lucide="mail"></i>
+              <li>
+                <a href="#reviews">
+                  Customer Reviews
+                </a>
+              </li>
 
-            <a href="mailto:sssmovers.countrywide@gmail.com">
-              sssmovers.countrywide@gmail.com
-            </a>
+              <li>
+                <a href="#contact">
+                  Contact Us
+                </a>
+              </li>
 
-          </div>
-
-
-          <div class="footer-contact-item">
-
-            <i data-lucide="map-pin"></i>
-
-            <span>
-
-              Detroit Crescent, Ext 53,<br>
-              Secunda, South Africa
-
-            </span>
-
-          </div>
-
-
-          <div class="footer-contact-item">
-
-            <i data-lucide="clock-3"></i>
-
-            <span>
-
-              Monday – Friday<br>
-              08:00 – 17:00
-
-            </span>
+            </ul>
 
           </div>
 
@@ -4016,7 +4275,15 @@
       <div class="footer-bottom">
 
         © 2026 SSS Furniture Removals. All Rights Reserved |
-        Built &amp; Developed by Nadine Volschenk
+
+        Built &amp; Developed by
+
+        <a
+          href="mailto:nadine.marshall45@gmail.com"
+          aria-label="Email Nadine Volschenk"
+        >
+          Nadine Volschenk
+        </a>
 
       </div>
 
@@ -4062,48 +4329,58 @@
 
     /* =======================================================
        SCROLL REVEAL ANIMATIONS
-       Works on desktop and mobile
     ======================================================= */
 
-    document.addEventListener("DOMContentLoaded", function() {
+    document.addEventListener(
+      "DOMContentLoaded",
+      function() {
 
-      const revealElements =
-        document.querySelectorAll(
-          ".scroll-reveal, .scroll-reveal-small"
-        );
+        const revealElements =
+          document.querySelectorAll(
+            ".scroll-reveal, .scroll-reveal-small"
+          );
 
 
-      const revealObserver =
-        new IntersectionObserver(
-          function(entries, observer) {
+        const revealObserver =
+          new IntersectionObserver(
+            function(entries, observer) {
 
-            entries.forEach(function(entry) {
+              entries.forEach(
+                function(entry) {
 
-              if (entry.isIntersecting) {
+                  if (entry.isIntersecting) {
 
-                entry.target.classList.add("active");
+                    entry.target.classList.add(
+                      "active"
+                    );
 
-                observer.unobserve(entry.target);
+                    observer.unobserve(
+                      entry.target
+                    );
 
-              }
+                  }
 
-            });
+                }
+              );
 
-          },
-          {
-            threshold: 0.12,
-            rootMargin: "0px 0px -60px 0px"
+            },
+            {
+              threshold: 0.12,
+              rootMargin: "0px 0px -60px 0px"
+            }
+          );
+
+
+        revealElements.forEach(
+          function(element) {
+
+            revealObserver.observe(element);
+
           }
         );
 
-
-      revealElements.forEach(function(element) {
-
-        revealObserver.observe(element);
-
-      });
-
-    });
+      }
+    );
 
 
     /* =======================================================
@@ -4112,30 +4389,112 @@
 
     document.querySelectorAll(
       '#mainNavbar .nav-link'
-    ).forEach(function(link) {
+    ).forEach(
+      function(link) {
 
-      link.addEventListener('click', function() {
+        link.addEventListener(
+          'click',
+          function() {
 
-        const navbar =
-          document.getElementById('mainNavbar');
-
-
-        if (navbar.classList.contains('show')) {
-
-          const bsCollapse =
-            bootstrap.Collapse.getInstance(navbar);
+            const navbar =
+              document.getElementById(
+                'mainNavbar'
+              );
 
 
-          if (bsCollapse) {
-            bsCollapse.hide();
+            if (
+              navbar.classList.contains(
+                'show'
+              )
+            ) {
+
+              const bsCollapse =
+                bootstrap.Collapse.getInstance(
+                  navbar
+                );
+
+
+              if (bsCollapse) {
+                bsCollapse.hide();
+              }
+
+            }
+
           }
+        );
 
+      }
+    );
+
+
+
+    /* =======================================================
+       MULTI-STEP QUOTE FORM
+    ======================================================= */
+
+    document.addEventListener('DOMContentLoaded', function() {
+
+      const form = document.getElementById('quoteForm');
+      if (!form) return;
+
+      const steps = Array.from(form.querySelectorAll('.quote-step'));
+      const progress = Array.from(form.querySelectorAll('.quote-progress-item'));
+      let currentStep = 1;
+
+      const movingDate = document.getElementById('movingDate');
+      if (movingDate) {
+        const today = new Date();
+        const year = today.getFullYear();
+        const month = String(today.getMonth() + 1).padStart(2, '0');
+        const day = String(today.getDate()).padStart(2, '0');
+        movingDate.min = `${year}-${month}-${day}`;
+      }
+
+      function updateStep(stepNumber) {
+        currentStep = stepNumber;
+
+        steps.forEach(function(step) {
+          step.classList.toggle('active', Number(step.dataset.step) === stepNumber);
+        });
+
+        progress.forEach(function(item) {
+          const number = Number(item.dataset.progress);
+          item.classList.toggle('active', number === stepNumber);
+          item.classList.toggle('completed', number < stepNumber);
+        });
+
+        form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      function validateCurrentStep() {
+        const activeStep = form.querySelector('.quote-step.active');
+        if (!activeStep) return true;
+
+        const fields = Array.from(activeStep.querySelectorAll('input, select, textarea'));
+        for (const field of fields) {
+          if (!field.checkValidity()) {
+            field.reportValidity();
+            return false;
+          }
         }
+        return true;
+      }
 
+      form.querySelectorAll('.quote-next').forEach(function(button) {
+        button.addEventListener('click', function() {
+          if (validateCurrentStep() && currentStep < 3) {
+            updateStep(currentStep + 1);
+          }
+        });
+      });
+
+      form.querySelectorAll('.quote-back').forEach(function(button) {
+        button.addEventListener('click', function() {
+          if (currentStep > 1) updateStep(currentStep - 1);
+        });
       });
 
     });
-
   </script>
 
 </body>
