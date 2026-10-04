@@ -1809,121 +1809,131 @@
     @media (max-width: 767px) {
 
       .section-padding {
-        padding: 62px 0;
+        padding: 65px 0;
       }
 
-      /* MOBILE NAVBAR */
-      .professional-navbar {
-        padding: 2px 0;
-      }
 
-      .professional-navbar .container {
-        min-height: 68px;
-      }
+      /* -------------------------
+         MOBILE NAVBAR
+      ------------------------- */
 
       .navbar-logo {
-        width: 188px;
-        height: 64px;
+        width: 190px;
+        height: 68px;
       }
 
-      .professional-toggler {
-        width: 46px;
-        height: 42px;
-        padding: 6px 9px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
 
-      .professional-navbar .navbar-collapse {
-        margin-top: 3px;
-        padding: 8px 0 10px;
-      }
+      /* -------------------------
+         MOBILE HERO
+      ------------------------- */
 
-      .professional-dropdown {
-        width: 100%;
-        gap: 2px;
-      }
-
-      .professional-dropdown .nav-link {
-        min-height: 46px;
-        padding: 10px 12px !important;
-        font-size: 13px;
-        border-radius: 6px;
-      }
-
-      /* MOBILE HERO */
       .hero {
-        min-height: 700px;
+        min-height: 720px;
         align-items: flex-start;
+
         background:
           linear-gradient(
             90deg,
-            rgba(7, 21, 44, 0.91) 0%,
-            rgba(7, 21, 44, 0.78) 54%,
-            rgba(7, 21, 44, 0.52) 100%
+            rgba(7, 21, 44, 0.88) 0%,
+            rgba(7, 21, 44, 0.70) 55%,
+            rgba(7, 21, 44, 0.48) 100%
           ),
           url('img1.jpeg') 62% center / cover no-repeat;
       }
 
       .hero-content {
         width: 100%;
-        padding: 102px 0 142px;
+        padding: 105px 0 135px;
       }
 
       .hero-label {
-        font-size: 10px;
-        line-height: 1.45;
-        letter-spacing: 1.25px;
-        margin-bottom: 13px;
-        padding-left: 9px;
-        max-width: 225px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.4px;
+        line-height: 1.5;
+        margin-bottom: 14px;
+        padding-left: 10px;
+        border-left-width: 3px;
+        max-width: 230px;
       }
 
       .hero h1 {
-        font-size: clamp(32px, 9vw, 38px);
-        line-height: 1.04;
-        margin-bottom: 20px;
+        font-size: 36px;
+        line-height: 1.02;
+        letter-spacing: -0.02em;
+        margin-bottom: 22px;
         max-width: 330px;
       }
 
       .hero-description {
         max-width: 335px;
-        font-size: 13.5px;
-        line-height: 1.7;
-        margin-bottom: 23px;
+        font-size: 14px;
+        line-height: 1.65;
+        margin-bottom: 24px;
       }
 
+
+      /* -------------------------
+         MOBILE SECTION HEADINGS
+      ------------------------- */
+
+      .section-label {
+        font-size: 11px;
+        letter-spacing: 1.3px;
+        margin-bottom: 9px;
+      }
+
+      .section-title {
+        font-size: 28px;
+        line-height: 1.16;
+        font-weight: 700;
+        letter-spacing: -0.018em;
+        margin-bottom: 18px;
+      }
+
+      .about-section .section-title {
+        font-size: 28px;
+        margin-bottom: 18px;
+      }
+
+
+      /* -------------------------
+         MOBILE BUTTONS
+      ------------------------- */
+
       .hero-buttons {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 9px;
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
         width: 100%;
-        max-width: 360px;
       }
 
       .btn-main,
       .btn-outline-main {
-        min-height: 54px;
-        width: 100%;
-        padding: 10px 9px;
-        display: inline-flex;
+        flex: 1;
+        min-height: 58px;
+        padding: 12px 10px;
+        display: flex;
         align-items: center;
         justify-content: center;
         text-align: center;
-        font-size: 11.5px;
+        font-size: 13px;
         line-height: 1.25;
       }
 
-      .hero-buttons [data-lucide] {
-        width: 16px;
-        height: 16px;
-        flex-shrink: 0;
-      }
 
-      /* MOBILE HERO SERVICE STRIP */
+      /* -------------------------
+         MOBILE HERO SERVICE STRIP
+      ------------------------- */
+
       .hero-bottom {
-        padding: 11px 8px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 13px 12px;
+        background: rgba(11, 30, 61, 0.97);
+        border-top: 2px solid rgba(255, 193, 7, 0.65);
       }
 
       .hero-bottom-inner {
@@ -1933,13 +1943,15 @@
       }
 
       .hero-service {
-        min-height: 36px;
-        padding: 5px 7px;
-        font-size: 8.5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 32px;
+        padding: 5px 10px;
+        font-size: 9px;
         line-height: 1.3;
-        letter-spacing: 0.35px;
+        letter-spacing: 0.55px;
         white-space: normal;
-        text-align: center;
       }
 
       .hero-service:nth-child(odd) {
@@ -1954,99 +1966,96 @@
         display: none;
       }
 
-      /* MOBILE HEADINGS */
-      .section-label {
-        font-size: 10px;
-        letter-spacing: 1.2px;
+
+      /* -------------------------
+         MOBILE ABOUT
+      ------------------------- */
+
+      .about-section {
+        background: var(--white);
+        color: var(--navy);
       }
 
-      .section-title,
-      .about-section .section-title {
-        font-size: 27px;
-        line-height: 1.15;
-        margin-bottom: 17px;
-      }
-
-      .section-text {
-        font-size: 14px;
-        line-height: 1.75;
-      }
-
-      /* MOBILE ABOUT */
       .about-panel {
-        padding: 0;
+        padding: 5px 0;
       }
 
-      .about-section .row {
-        --bs-gutter-y: 2rem;
+      .about-section .section-title {
+        margin-bottom: 18px;
+        color: var(--navy);
+      }
+
+      .about-section .section-text {
+        color: var(--text);
       }
 
       .about-copy {
-        margin-bottom: 14px;
+        margin-bottom: 15px;
       }
 
       .about-divider {
-        margin: 27px 0;
+        margin: 28px 0;
+        background: rgba(11, 30, 61, 0.14);
       }
 
       .about-features {
         grid-template-columns: 1fr 1fr;
-        gap: 22px 18px;
+        gap: 25px 20px;
+      }
+
+      .about-feature {
+        padding: 0;
+      }
+
+      .about-feature:hover {
+        transform: none;
       }
 
       .about-feature h4 {
-        font-size: 9.5px;
-        line-height: 1.45;
+        font-size: 10px;
+        font-weight: 700;
+        color: var(--navy);
       }
 
-      /* MOBILE SERVICE CARDS / IMAGES */
-      .service-image {
-        height: auto;
-        aspect-ratio: 16 / 10;
-        object-fit: cover;
-      }
 
-      .service-content {
-        padding: 21px 19px 22px;
-      }
+      /* -------------------------
+         MOBILE SERVICES
+      ------------------------- */
 
       .service-content h3 {
-        font-size: 17px;
+        font-size: 18px;
+        font-weight: 700;
       }
 
-      .service-content p {
-        font-size: 13px;
-        line-height: 1.65;
-      }
 
-      /* MOBILE WHY */
-      .why-card {
-        padding: 24px 21px;
-      }
+      /* -------------------------
+         MOBILE WHY
+      ------------------------- */
 
       .why-card h3 {
-        font-size: 16px;
+        font-size: 17px;
+        font-weight: 600;
       }
 
-      .why-card p {
-        font-size: 13px;
-      }
 
-      /* MOBILE MOVING ASSISTANCE */
+      /* -------------------------
+         MOBILE MOVING ASSISTANCE
+      ------------------------- */
+
       .highlight-section {
-        padding: 65px 0;
+        padding: 70px 0;
       }
 
       .highlight-section .section-heading {
-        margin-bottom: 42px;
+        margin-bottom: 45px;
       }
 
       .highlight-section .section-title {
-        font-size: 28px;
+        font-size: 29px;
       }
 
       .highlight-section .section-heading .section-text {
-        font-size: 13.5px;
+        font-size: 14px;
         line-height: 1.7;
       }
 
@@ -2056,236 +2065,94 @@
       }
 
       .moving-process::before {
-        top: 30px;
-        bottom: 30px;
-        left: 29px;
+        top: 32px;
+        bottom: 32px;
+        left: 31px;
+        right: auto;
         width: 2px;
+        height: auto;
       }
 
       .moving-step {
         display: grid;
-        grid-template-columns: 58px minmax(0, 1fr);
-        column-gap: 17px;
+        grid-template-columns: 64px minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        column-gap: 20px;
+        row-gap: 2px;
         text-align: left;
-        padding: 0 0 29px;
+        padding: 0 0 34px;
+        background: transparent;
+        align-items: start;
+      }
+
+      .moving-step:last-child {
+        padding-bottom: 0;
       }
 
       .moving-icon {
-        width: 58px;
-        height: 58px;
-        border-width: 4px;
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        margin: 0;
+        width: 64px;
+        height: 64px;
+        border-color: var(--light);
       }
 
       .moving-step h3 {
-        margin: 5px 0 5px;
-        font-size: 16px;
+        grid-column: 2;
+        grid-row: 1;
+        margin: 8px 0 2px;
+        font-size: 17px;
+        font-weight: 600;
+        line-height: 1.25;
       }
 
       .moving-step p {
-        font-size: 12.5px;
-        line-height: 1.6;
-      }
-
-      /* MOBILE CTA */
-      .cta-section {
-        min-height: 390px;
-      }
-
-      .cta-content h2 {
-        font-size: 31px;
-        line-height: 1.1;
-      }
-
-      .cta-content p {
-        font-size: 13.5px;
-        line-height: 1.7;
-      }
-
-      /* MOBILE REVIEWS / FAQ */
-      .review-card {
-        padding: 24px 20px;
-      }
-
-      .accordion-button {
-        padding: 17px 16px;
-        font-size: 14px;
-        line-height: 1.4;
-      }
-
-      .accordion-body {
-        padding: 16px;
+        grid-column: 2;
+        grid-row: 2;
+        margin: 0;
+        max-width: 100%;
         font-size: 13px;
-        line-height: 1.7;
-      }
-
-      /* MOBILE CONTACT */
-      .contact-layout {
-        text-align: center;
-      }
-
-      .contact-info-column {
-        align-items: center;
-      }
-
-      .contact-info-card {
-        width: 100%;
-        padding: 21px 18px;
-        text-align: left;
-      }
-
-      .contact-info-item {
-        gap: 12px;
-        margin-bottom: 17px;
-      }
-
-      .contact-icon {
-        width: 44px;
-        height: 44px;
-      }
-
-      .contact-icon [data-lucide] {
-        width: 18px;
-        height: 18px;
-      }
-
-      .contact-info-item h4 {
-        font-size: 11px;
-      }
-
-      .contact-info-item a,
-      .contact-info-item p {
-        font-size: 13px;
-        overflow-wrap: anywhere;
-      }
-
-      .contact-form-column {
-        width: 100%;
-      }
-
-      .contact-form {
-        width: 100%;
-        padding: 23px 17px;
-        margin-top: 27px;
-        border-radius: 8px;
-      }
-
-      .contact-form h3 {
-        font-size: 20px;
-        margin-bottom: 21px;
-      }
-
-      .contact-form .row {
-        --bs-gutter-x: .75rem;
-        --bs-gutter-y: .75rem;
-      }
-
-      .form-label {
-        font-size: 11px;
-        margin-bottom: 6px;
-      }
-
-      .form-control,
-      .form-select {
-        min-height: 48px;
-        padding: 11px 12px;
-        font-size: 13px;
-      }
-
-      textarea.form-control {
-        min-height: 112px;
-      }
-
-      /* 3-STEP QUOTE FORM */
-      .quote-progress {
-        gap: 4px;
-        margin-bottom: 22px;
-      }
-
-      .quote-progress-item {
-        gap: 4px;
-        font-size: 8px;
-        letter-spacing: .02em;
-        white-space: nowrap;
-      }
-
-      .quote-progress-item strong {
-        display: none;
-      }
-
-      .quote-progress-item span {
-        width: 28px;
-        height: 28px;
-        flex: 0 0 28px;
-      }
-
-      .quote-progress-line {
-        min-width: 7px;
-      }
-
-      .quote-step-heading {
-        margin-bottom: 19px;
-      }
-
-      .quote-step-heading h4 {
-        font-size: 18px;
-        line-height: 1.3;
-      }
-
-      .quote-step-heading p {
-        font-size: 11.5px;
-        line-height: 1.6;
-      }
-
-      .quote-check-grid {
-        grid-template-columns: 1fr;
-        gap: 8px;
-      }
-
-      .quote-check {
-        min-height: 48px;
-        padding: 10px 11px;
-        font-size: 11.5px;
-      }
-
-      .quote-check input {
-        width: 17px;
-        height: 17px;
-      }
-
-      .quote-step-actions {
-        flex-direction: column-reverse;
-        gap: 9px;
-        margin-top: 21px;
-      }
-
-      .quote-step-actions .btn-main,
-      .quote-step-actions .btn-outline-main {
-        width: 100%;
-        min-height: 50px;
-        flex: none;
-      }
-
-      .quote-next {
-        min-height: 50px;
-        margin-top: 20px;
-      }
-
-      .quote-note {
-        font-size: 9.5px;
         line-height: 1.55;
       }
 
-      /* MOBILE FOOTER */
+
+      /* -------------------------
+         MOBILE CTA
+      ------------------------- */
+
+      .cta-content h2 {
+        font-size: 34px;
+        font-weight: 700;
+        line-height: 1.1;
+      }
+
+
+      /* -------------------------
+         MOBILE CONTACT
+      ------------------------- */
+
+      .contact-form {
+        padding: 25px 20px;
+        margin-top: 35px;
+      }
+
+      .contact-form h3 {
+        font-size: 21px;
+        font-weight: 700;
+      }
+
+
+      /* -------------------------
+         MOBILE FOOTER
+      ------------------------- */
+
       footer {
-        padding-top: 45px;
+        padding-top: 50px;
       }
 
       .footer-main {
-        padding-bottom: 34px;
-      }
-
-      .footer-main .row {
-        --bs-gutter-y: 2.3rem;
+        padding-bottom: 40px;
       }
 
       .footer-brand-block {
@@ -2293,62 +2160,48 @@
       }
 
       .footer-brand {
-        font-size: 25px;
-        line-height: 1.15;
+        font-size: 27px;
+        line-height: 1.16;
+        letter-spacing: -0.018em;
       }
 
-      .footer-tagline {
-        font-size: 9.5px;
-        letter-spacing: 1.5px;
+      .footer-brand span {
+        font-weight: 700;
       }
 
       .footer-description {
-        font-size: 12.5px;
-        line-height: 1.75;
-        margin-top: 17px;
-      }
-
-      .footer-heading {
-        margin-bottom: 17px;
-      }
-
-      .footer-links li {
-        margin-bottom: 10px;
-      }
-
-      .footer-links a {
-        font-size: 12px;
-        min-height: 32px;
+        max-width: 100%;
       }
 
       .footer-buttons {
         width: 100%;
-        max-width: 100%;
+        max-width: 340px;
         flex-direction: column;
-        gap: 8px;
-        margin-top: 21px;
       }
 
       .footer-btn {
         width: 100%;
-        min-height: 45px;
       }
 
       .footer-bottom {
-        padding: 18px 13px 21px;
-        font-size: 9.5px;
-        line-height: 1.7;
+        padding-left: 15px;
+        padding-right: 15px;
       }
 
-      /* FLOATING CALL BUTTON */
-      .floating-call {
-        width: 52px;
-        height: 52px;
-        right: 14px;
-        bottom: 14px;
+
+      /* -------------------------
+         MOBILE CONTACT ICONS
+      ------------------------- */
+
+      .contact-icon {
+        width: 46px;
+        height: 46px;
       }
 
-    }
+      .contact-icon [data-lucide] {
+        width: 19px;
+        height: 19px;
+      }
 
 
     @media (max-width: 380px) {
@@ -2358,79 +2211,102 @@
         height: 58px;
       }
 
-      .professional-navbar .container {
-        min-height: 62px;
-      }
-
       .hero {
-        min-height: 690px;
+        min-height: 700px;
         background-position: 64% center;
       }
 
       .hero-content {
-        padding-top: 94px;
-        padding-bottom: 138px;
+        padding-top: 95px;
+        padding-bottom: 125px;
       }
 
       .hero h1 {
-        font-size: 32px;
+        font-size: 33px;
       }
 
       .hero-description {
-        font-size: 13px;
-      }
-
-      .hero-buttons {
-        gap: 8px;
+        font-size: 13.5px;
       }
 
       .btn-main,
       .btn-outline-main {
-        min-height: 52px;
-        padding: 9px 7px;
-        font-size: 10.5px;
+        font-size: 12px;
+        min-height: 55px;
+        padding: 10px 8px;
       }
 
       .hero-service {
-        font-size: 8px;
-        padding-left: 5px;
-        padding-right: 5px;
+        font-size: 8.5px;
+        padding-left: 7px;
+        padding-right: 7px;
       }
 
       .section-title {
-        font-size: 25px;
+        font-size: 26px;
       }
 
       .highlight-section .section-title {
-        font-size: 27px;
+        font-size: 28px;
       }
 
       .moving-step {
-        grid-template-columns: 54px minmax(0, 1fr);
-        column-gap: 14px;
-      }
-
-      .moving-process::before {
-        left: 27px;
+        grid-template-columns: 60px minmax(0, 1fr);
+        column-gap: 16px;
+        padding-bottom: 30px;
       }
 
       .moving-icon {
-        width: 54px;
-        height: 54px;
+        width: 60px;
+        height: 60px;
       }
 
-      .quote-progress-item span {
-        width: 26px;
-        height: 26px;
-        flex-basis: 26px;
+      .moving-step h3 {
+        font-size: 17px;
       }
 
-      .contact-form {
-        padding-left: 14px;
-        padding-right: 14px;
+      .moving-step p {
+        font-size: 12.5px;
       }
 
     }
+
+
+      .quote-progress {
+        gap: 5px;
+        margin-bottom: 24px;
+      }
+
+      .quote-progress-item {
+        gap: 5px;
+        font-size: 8px;
+      }
+
+      .quote-progress-item strong {
+        display: none;
+      }
+
+      .quote-progress-item span {
+        width: 27px;
+        height: 27px;
+      }
+
+      .quote-step-heading h4 {
+        font-size: 19px;
+      }
+
+      .quote-check-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .quote-step-actions {
+        flex-direction: column-reverse;
+      }
+
+      .quote-step-actions .btn-main,
+      .quote-step-actions .btn-outline-main {
+        width: 100%;
+      }
 
     /* =========================================================
        REDUCED MOTION
@@ -2460,6 +2336,78 @@
     }
 
   </style>
+
+<style>
+/* =========================================================
+   MOBILE CONTACT CARD FIX
+   Mobile-only: prevents long email/text from overflowing.
+========================================================= */
+@media (max-width: 767px) {
+  .contact-info-card {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 22px 18px;
+    overflow: hidden;
+  }
+
+  .contact-info-item {
+    width: 100%;
+    min-width: 0;
+    gap: 14px;
+    box-sizing: border-box;
+  }
+
+  .contact-info-item > div:last-child {
+    min-width: 0;
+    max-width: 100%;
+    flex: 1 1 auto;
+  }
+
+  .contact-info-item h4 {
+    margin-bottom: 4px;
+  }
+
+  .contact-info-item a,
+  .contact-info-item p {
+    display: block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .contact-info-item a {
+    white-space: normal;
+  }
+
+  .contact-icon {
+    flex: 0 0 48px;
+  }
+}
+
+@media (max-width: 380px) {
+  .contact-info-card {
+    padding: 20px 15px;
+  }
+
+  .contact-info-item {
+    gap: 11px;
+  }
+
+  .contact-icon {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+  }
+
+  .contact-info-item a,
+  .contact-info-item p {
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+}
+</style>
+
 </head>
 
 
