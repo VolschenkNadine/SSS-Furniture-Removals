@@ -865,6 +865,14 @@ h1, h2, h3, h4, h5, h6 { font-family: 'DM Sans', sans-serif; }
 .why .why-tile:hover .why-symbol{transform:translateY(-4px)}
 @media(max-width:540px){.why .why-symbol{height:48px}.why .why-symbol svg{width:38px;height:38px}}
 @media(prefers-reduced-motion:reduce){.why .why-symbol{transition:none}.why .why-tile:hover .why-symbol{transform:none}}
+
+/* Mobile-only: reduce the empty space above the complete truck photograph. */
+@media (max-width:600px){
+  .vb-cinema .vb-scene-photo,
+  .vb-cinema .vb-truck-depth img{
+    object-position:center calc(50% - 65px)!important;
+  }
+}
 </style></head><body><a class="visually-hidden-focusable" href="#main">Skip to content</a>
 <header class="nav-shell vb-nav" id="siteNav">
   <div class="vb-nav-glow" aria-hidden="true"></div>
@@ -1262,7 +1270,9 @@ h1, h2, h3, h4, h5, h6 { font-family: 'DM Sans', sans-serif; }
        CREATE MODERN LUCIDE ICONS
     ======================================================= */
 
-    lucide.createIcons();
+    if (typeof window.lucide !== "undefined" && typeof window.lucide.createIcons === "function") {
+      window.lucide.createIcons();
+    }
 
 
     /* =======================================================
