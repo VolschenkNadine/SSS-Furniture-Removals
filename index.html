@@ -873,7 +873,7 @@ h1, h2, h3, h4, h5, h6 { font-family: 'DM Sans', sans-serif; }
     object-position:center calc(50% - 65px)!important;
   }
 }
-</style></head><body><a class="visually-hidden-focusable" href="#main">Skip to content</a>
+</style><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script></head><body><a class="visually-hidden-focusable" href="#main">Skip to content</a>
 <header class="nav-shell vb-nav" id="siteNav">
   <div class="vb-nav-glow" aria-hidden="true"></div>
   <div class="wrap nav-inner">
@@ -1077,24 +1077,9 @@ h1, h2, h3, h4, h5, h6 { font-family: 'DM Sans', sans-serif; }
       </div>
       <div class="sss-contact-trust"><span><b>01</b> TELL US ABOUT YOUR MOVE</span><span><b>02</b> WE REVIEW THE DETAILS</span><span><b>03</b> WE GET BACK TO YOU</span></div>
     </div>
-    <div class="sss-contact-panel-wrap" id="sssContactPanelWrap" hidden><div class="contact-form" id="sssQuotePanel"><h3>Request a free quote <span style="color:#FFC107">↗</span></h3><form action="https://formspree.io/f/xjyvaqky" class="multi-step-form" id="quoteForm" method="POST">
+    <div class="sss-contact-panel-wrap" id="sssContactPanelWrap" hidden><div class="contact-form" id="sssQuotePanel"><h3>Request a free quote <span style="color:#FFC107">↗</span></h3><form action="#contact" class="multi-step-form" id="quoteForm" method="POST" novalidate onsubmit="return false">
 <input name="subject" type="hidden" value="Furniture Removal Quote Request"/>
-<div aria-label="Quote request progress" class="quote-progress">
-<div class="quote-progress-item active" data-progress="1">
-<span>01</span>
-<strong>Your Move</strong>
-</div>
-<div class="quote-progress-line"></div>
-<div class="quote-progress-item" data-progress="2">
-<span>02</span>
-<strong>Move Details</strong>
-</div>
-<div class="quote-progress-line"></div>
-<div class="quote-progress-item" data-progress="3">
-<span>03</span>
-<strong>Your Details</strong>
-</div>
-</div>
+<div aria-label="Quote request progress" class="quote-progress"><div class="quote-progress-item active" data-progress="1"><span>01</span><strong>Your Move</strong></div><div class="quote-progress-line"></div><div class="quote-progress-item " data-progress="2"><span>02</span><strong>Services</strong></div><div class="quote-progress-line"></div><div class="quote-progress-item " data-progress="3"><span>03</span><strong>Inventory</strong></div><div class="quote-progress-line"></div><div class="quote-progress-item " data-progress="4"><span>04</span><strong>Your Details</strong></div><div class="quote-progress-line"></div><div class="quote-progress-item " data-progress="5"><span>05</span><strong>Signature</strong></div></div>
 <div class="quote-step active" data-step="1">
 <div class="quote-step-heading">
 <span>STEP 1</span>
@@ -1104,11 +1089,11 @@ h1, h2, h3, h4, h5, h6 { font-family: 'DM Sans', sans-serif; }
 <div class="row g-3">
 <div class="col-md-6">
 <label class="form-label" for="movingFrom">Moving From *</label>
-<input class="form-control" id="movingFrom" name="moving_from" placeholder="Suburb / City" required="" type="text"/>
+<input class="form-control" id="movingFrom" name="moving_from" placeholder="Street address, suburb, city, postal code" required="" type="text"/>
 </div>
 <div class="col-md-6">
 <label class="form-label" for="movingTo">Moving To *</label>
-<input class="form-control" id="movingTo" name="moving_to" placeholder="Suburb / City" required="" type="text"/>
+<input class="form-control" id="movingTo" name="moving_to" placeholder="Street address, suburb, city, postal code" required="" type="text"/>
 </div>
 <div class="col-md-7">
 <label class="form-label" for="movingDate">Preferred Moving Date *</label>
@@ -1195,14 +1180,14 @@ h1, h2, h3, h4, h5, h6 { font-family: 'DM Sans', sans-serif; }
                     Back
                   </button>
 <button class="quote-next btn-main" type="button">
-                    Continue to Your Details
+                    Continue to Inventory
                     <i data-lucide="arrow-right"></i>
 </button>
 </div>
 </div>
-<div class="quote-step" data-step="3">
+<div class="quote-step" data-step="3"><div class="quote-step-heading"><span>STEP 3</span><h4>Your inventory</h4><p>Enter quantities for items to move. Add custom items as needed.</p></div><div id="sssInventory"></div><button type="button" class="quote-back" id="sssAddItem">Add custom item</button><div class="quote-step-actions"><button type="button" class="quote-back">Back</button><button type="button" class="quote-next">Continue to Your Details</button></div></div><div class="quote-step" data-step="4">
 <div class="quote-step-heading">
-<span>STEP 3</span>
+<span>STEP 4</span>
 <h4>How can we contact you?</h4>
 <p>Almost done. We only need your contact details so we can get back to you with your quote.</p>
 </div>
@@ -1237,14 +1222,202 @@ h1, h2, h3, h4, h5, h6 { font-family: 'DM Sans', sans-serif; }
 <i data-lucide="arrow-left"></i>
                     Back
                   </button>
-<button class="btn-main quote-submit" type="submit">
+<button class="btn-main quote-next" type="button">
 <i data-lucide="send"></i>
-                    Request My Free Quote
+                    Continue to Signature
                   </button>
 </div>
 <p class="quote-note">By submitting this form, you are requesting a quote. We will contact you to discuss the move and confirm the details.</p>
 </div>
-</form></div></div>
+<div class="quote-step" data-step="5"><div class="quote-step-heading"><span>STEP 5</span><h4>Terms and signature</h4><p>Read the terms before signing. Requesting a quote does not create a booking.</p></div><div tabindex="0" aria-label="Terms and conditions" style="max-height:340px;overflow:auto;border:1px solid #d9dfe6;padding:14px;white-space:pre-wrap;font-size:12px;line-height:1.7">SSS FURNITURE REMOVALS
+DETROIT CRESCENT EXT 53, STAND 8755
+SECUNDA, MPUMALANGA
+MONIQUE: 066 431 6228
+ALTA: 065 872 6032
+EMAIL: SSSMOVERS.COUNTRYWIDE@GMAIL.COM
+_____________________________________________________________________________
+1. Acceptance of Terms
+Acceptance of a quotation, payment of a deposit, confirmation of booking, or permitting loading to commence
+constitutes full acceptance of these Terms and Conditions.
+2. Quotations
+Quotations are based on information supplied by the Client. Any undisclosed items, additional volume, special
+handling requirements or changed circumstances will result in additional charges.
+3. Inventory
+Only items listed on the inventory or quotation will be transported. Undisclosed items will be refused or charged
+additionally. The inventory list is deemed the complete list of goods unless amended and communicated by latest
+48 hours before the move.
+4. Special Items/ Heavy items
+The Client must disclose safes, pianos, pool tables, marble furniture, heavy appliances, generators and similar items
+before booking. Heavy items are any items exceeding 20kg or requiring more than 2 persons to carry or special
+lifting equipment.
+5. Access Requirements
+The Client is responsible for ensuring adequate truck access, parking, permits, body corporate approvals, lift
+bookings and safe loading/offloading conditions. The client is responsible for ensuring that suitable vehicle access
+is available at the collection and/or delivery address. If our removal truck cannot access the yard or property, and
+the carrying distance exceeds 10 metres, the client will be required to arrange a suitable bakkie or shuttle service
+at their own cost to transport the goods between the truck and the property. Any additional time, labour or
+handling required due to restricted access or the additional carrying distance will be subject to an additional
+charge, payable by the client.
+6. Packing Responsibilities
+Unless packing services are purchased from SSS Furniture Removals, the Client remains responsible for packing,
+wrapping and protecting all goods.
+7. Fragile Items
+All fragile items include but are not limited to: Televisions, mirrors, paintings, artwork, antiques, ornaments,
+marble items, glass furniture and display cabinets are transported entirely at the Client&#x27;s risk and it is the client’s
+responsibility to ensure that these items are protected and secured to avoid damages. These conclusions do not
+apply where damage is caused by the gross negligence or intentional misconduct of SSS furniture removals or its
+employees. SSS furniture removals will always try their best to exercise reasonable care during handling and
+transport.
+8. Television Inspection
+All televisions must be inspected and tested by the Client and Driver before loading. Client must ensure that TVs
+are then packed in suitable boxes, bubble wrap, foam protection or equivalent packaging. SSS Furniture Removals
+
+accepts no liability for cracked screens, internal panel damage, pixel damage, display faults or electronic failure.
+SSS furniture removals will always try their best to exercise reasonable care during handling and transport.
+9. Electronic Equipment
+Computers, laptops, printers, sound systems, gaming consoles and electronic devices travel entirely at the Client&#x27;s
+risk. SSS furniture removals will always try their best to exercise reasonable care during handling and transport. It
+is suggested that these items are transported in the Client’s personal vehicle and not in the truck.
+10. Client Supervision
+The Client or authorised representative must supervise loading and offloading and identify all fragile or valuable
+items.
+11. Client-Packed Goods
+SSS Furniture Removals accepts no liability for contents packed by the Client, including but not limited to, boxes,
+bags, drawers, cupboards and containers.
+12. Valuables
+Cash, jewellery, watches, keys, passports, firearms, Medication, title deeds and important documents must not be
+loaded onto the vehicle. Please notify the driver and assistants during loading process to ensure that these items do
+not get loaded into the truck.
+13. Furniture Condition
+SSS Furniture Removals shall not be responsible for damage caused by pre-existing defects, weak joints, wear and
+tear, previous repairs, age or poor workmanship. SSS furniture removals will also not accept responsibility for any
+damages caused to furniture by unforeseen circumstances like potholes, bad roads, heavy winds etc.
+14. MDF and Flat-Pack Furniture
+MDF, chipboard and self-assembled furniture may weaken during moving, dismantling or reassembly. Such items
+are transported at the Client&#x27;s risk. SSS furniture removals will always try their best to exercise reasonable care
+during handling and transport.
+15. Disassembly and Reassembly
+SSS Furniture Removals shall not be liable for structural failure of furniture resulting from previous assembly, age,
+hidden defects or material weakness.
+16. Weather
+The Client acknowledges that moving may continue during adverse weather conditions where reasonably
+necessary. SSS Furniture Removals shall not be liable for weather-related damage beyond its reasonable control.
+17.FORCE MAJEURE
+SSS Furniture Removals shall not be liable for any loss, damage, delay, failure to perform, or additional costs arising
+directly or indirectly from any event beyond its reasonable control, including but not limited to acts of God, severe
+weather conditions, floods, storms, fires, accidents, road closures, traffic disruptions, civil unrest, riots, strikes,
+labour disputes, government actions, pandemics, epidemics, vehicle breakdowns despite reasonable maintenance,
+power failures, fuel shortages, theft, hijacking, or any other unforeseen circumstance that prevents or delays the
+performance of services. In the event of a Force Majeure occurrence, SSS Furniture Removals shall be entitled to
+suspend, delay, reschedule, or cancel the affected services without incurring any liability to the Customer. The
+
+Company shall make reasonable efforts to resume services as soon as practicably possible. The Customer shall
+remain liable for any costs, expenses, storage charges, accommodation expenses, waiting time, additional transport
+costs, toll fees, fuel costs, or other charges reasonably incurred by SSS Furniture Removals as a result of the Force
+Majeure event. Under no circumstances shall SSS Furniture Removals be liable for any indirect, consequential,
+special, or economic loss suffered by the Customer arising from a Force Majeure event.
+18. Delays
+SSS Furniture Removals shall not be liable for delays caused by traffic, accidents, breakdowns, road closures,
+strikes, civil unrest, weather or events beyond its control. Additional distance, route changes requested by the
+Client or unforeseen access requirements will incur additional charges.
+19. Waiting Time
+Additional waiting time caused by the Client will be charged at the prevailing rate. SSS Furniture Removals will
+allow a grace period of thirty (30) minutes from the scheduled arrival time. Should the Customer, their
+representative, the premises, keys, access arrangements, lifts, security clearance, or any other circumstance under
+the Customer&#x27;s control cause a delay exceeding thirty (30) minutes, a waiting time charge of R500.00 per hour will
+commence.
+20. ACCESS RESTRICTIONS, FAILED DELIVERY AND STORAGE
+The Customer is responsible for ensuring that SSS Furniture Removals has safe, legal, and unrestricted access to
+the collection and delivery premises at the agreed date and time.
+Should loading or delivery be delayed, prevented, or unable to commence or be completed due to restricted access,
+locked premises, unavailable keys, security restrictions, estate regulations, lift unavailability, insufficient parking,
+road restrictions, lack of permits, incorrect address information, absence of the Customer or their representative,
+or any other circumstance beyond the Company&#x27;s control, SSS Furniture Removals shall not be held liable for any
+resulting delay or additional costs.
+Where delivery cannot be completed for any reason not attributable to SSS Furniture Removals, the Company may,
+at its sole discretion:
+(a) leave the goods secured on the vehicle until delivery can be arranged;
+(b) return the goods to the Company&#x27;s yard or other secure storage facility; or
+(c) reschedule the delivery for a later date and time.
+The Customer shall be liable for all additional charges arising from such circumstances, including but not limited to
+waiting time charges, additional labour, storage fees, overnight vehicle retention charges, return-trip costs, fuel,
+toll fees, accommodation expenses, security costs, and any subsequent redelivery charges.
+SSS Furniture Removals shall not be liable for any loss, delay, inconvenience, business interruption, or
+consequential damages resulting from a delayed or failed delivery caused by circumstances beyond its control or
+by the Customer&#x27;s failure to provide adequate access.
+Any goods remaining on the Company&#x27;s vehicle or at the Company&#x27;s premises due to a failed delivery shall remain
+at the Customer&#x27;s sole risk, and the Customer shall remain liable for all associated costs until successful delivery
+has been completed.
+Return-to-yard fee: Full price of Invoice.
+Truck storage fee: R1,000 per night the truck is occupied.
+
+Redelivery fee: Quoted based on distance and labour required.
+21. TRUCK CAPACITY AND ADDITIONAL LOADS
+All quotations provided by SSS Furniture Removals are based on the information, inventory, photographs,
+measurements, and descriptions supplied by the Customer.
+Should the volume of goods, additional items, undisclosed items, inaccurate inventory information, or any other
+circumstance result in the allocated vehicle being insufficient to accommodate all goods, SSS Furniture Removals
+shall not be held liable for any delays, additional trips, or costs arising therefrom.
+Where the allocated vehicle is unable to accommodate all goods, SSS Furniture Removals may, at its sole discretion:
+(a) arrange an additional vehicle;
+(b) arrange a larger vehicle, subject to availability;
+(c) perform one or more additional trips; or
+(d) reschedule the transportation of the remaining goods.
+The Customer shall be responsible for all additional costs incurred, including but not limited to additional labour,
+vehicle charges, fuel, toll fees, accommodation expenses, waiting time charges, and any other costs associated with
+the transportation of the remaining goods.
+SSS Furniture Removals shall not be responsible for any loss, delay, inconvenience, or consequential damages
+resulting from insufficient vehicle capacity caused by inaccurate, incomplete, or misleading information supplied
+by the Customer.
+22. Driver and Truck Inspection
+Upon completion of delivery, the Client and driver must inspect the truck together to ensure all goods have been
+offloaded.
+23. Missing Items
+Claims for missing items must be reported immediately and before the vehicle departs where reasonably possible.
+24. Staff Bag Inspections
+The Client acknowledges that crew bags will be inspected by the driver before employees are dropped off in order
+to prevent theft allegations and protect all parties.
+25. Complaints
+Visible damage must be reported within 48 hours. Hidden damage must be reported as soon as reasonably
+discovered.
+26. Payment Terms
+A 50% deposit is required to secure the Client’s move. Full payment is due prior to departure of vehicle from SSS
+yard.
+
+27. Cancellation Policy
+Cancellations or postponements must be made at least 5 days before the scheduled move. SSS furniture removals
+will retain a reasonable portion of the deposit to cover costs already incurred.
+28. Insurance
+SSS Furniture Removals maintains Goods-in-Transit cover up to R350,000 per load, subject to insurer approval,
+terms, exclusions and limits. The insurance does not cover damage to individual items and only on a load as full
+where applicable to terms and conditions. This is not comprehensive insurance.
+29. Insurance Events Covered
+This cover applies only to fire affecting the vehicle, hijacking, theft of the entire vehicle and load, looting, or
+catastrophic accidents resulting in total loss of the load. This is not comprehensive insurance. Individual items are
+not insured against accidental damage.
+30. Insurance Exclusions
+The insurance does not cover Individual items against accidental damage of/ not limited to, Scratches, dents, chips,
+cosmetic damage, fragile items, televisions, mirrors, paintings, glass items, marble items, client-packed goods,
+inadequate packing, electrical/mechanical failure etc.
+31. Additional Insurance
+Clients with goods exceeding R350,000 in value are responsible for arranging additional insurance.
+32. Limitation of Liability
+SSS Furniture Removals shall not be liable for indirect, consequential, special or economic losses including loss of
+income, business interruption or replacement costs.
+33. Indemnity
+The Client indemnifies SSS Furniture Removals, its owners, employees, drivers, packers and contractors against
+claims except where gross negligence is proven.
+34. Photographic Evidence
+SSS Furniture Removals may photograph items before loading and after offloading for record keeping and dispute
+resolution purposes. Photographs taken before loading and after delivery may be used as evidence of the condition
+of goods.
+35. Dispute Resolution
+The Client shall provide SSS Furniture Removals with 14 days to investigate any complaint before legal
+proceedings are instituted.
+36. Governing Law
+Any disputes shall be heard by the courts of Mpumalanga, South Africa
+SSS furniture removals reserves the right to refuse loading or delivery where conditions are unsafe or may
+place employees, equipment or property at risk.</div><label class="quote-check mt-3"><input type="checkbox" id="sssAccept" required> I acknowledge that I have read, understood and accepted these Terms and Conditions.</label><label class="form-label mt-3" for="sssSigner">Client name *</label><input class="form-control" id="sssSigner" required maxlength="150"><label class="form-label mt-3" for="sssSignature">Signature *</label><canvas id="sssSignature" width="900" height="300" style="display:block;width:100%;height:150px;touch-action:none;border:1px solid #aab4c1;background:white" aria-label="Draw your signature here"></canvas><button type="button" id="sssClear" class="quote-back mt-2">Clear signature</button><label class="form-label mt-3" for="sssFiles">Supporting documents (optional, maximum 3 files)</label><input class="form-control" id="sssFiles" type="file" multiple accept=".pdf,.jpg,.jpeg,.png"><p class="quote-note">JPG and PNG photos are automatically compressed to 500 KB or less when needed. PDFs must be 500 KB or less. Please do not upload identity documents. Signing time will be recorded on submission.</p><div class="cf-turnstile mt-3" data-sitekey="0x4AAAAAAGVfaUqNXCQxi9mx" data-action="quotation_request"></div><div class="quote-step-actions"><button type="button" class="quote-back">Back</button><button type="submit" class="btn-main">Request My Free Quote</button></div><p id="sssSubmitStatus" role="status"></p></div></form></div></div>
     <div class="sss-contact-details reveal"><span class="sss-contact-details-title">PREFER TO TALK?</span><a href="tel:+27664316228"><i data-lucide="phone"></i> 066 431 6228</a><a href="tel:+27658726032"><i data-lucide="smartphone"></i> 065 872 6032</a><a href="mailto:sssmovers.countrywide@gmail.com"><i data-lucide="mail"></i> EMAIL OUR TEAM</a><span class="sss-contact-details-location">SECUNDA, MPUMALANGA · MON–FRI 08:00–17:00</span></div>
   </div>
 </section></main>
@@ -1428,15 +1601,89 @@ h1, h2, h3, h4, h5, h6 { font-family: 'DM Sans', sans-serif; }
         return true;
       }
 
+      const inventory = document.getElementById('sssInventory');
+      const rooms = {'Living room':['Sofa','Armchair','Coffee table','TV','TV stand','Bookshelf'], 'Bedroom':['Single bed','Double bed','Queen bed','King bed','Mattress','Wardrobe','Chest of drawers','Bedside table'], 'Kitchen':['Fridge','Freezer','Stove','Microwave','Dishwasher','Kitchen table','Chair'], 'Dining room':['Dining table','Dining chair','Sideboard'], 'Laundry':['Washing machine','Tumble dryer'], 'Office':['Desk','Office chair','Filing cabinet','Computer','Printer'], 'Garage / outdoor':['Toolbox','Bicycle','Garden furniture','Braai','Lawnmower'], 'Other / special items':['Boxes','Mirror','Painting','Safe','Piano','Pool table','Generator']};
+      function addItem(parent, room, item, custom=false){
+        const row=document.createElement('div');row.className='row g-2 align-items-center mb-2';row.dataset.room=room;
+        const label=document.createElement('div');label.className='col-8';
+        if(custom){const input=document.createElement('input');input.className='form-control';input.placeholder='Room / item';input.maxLength=150;input.setAttribute('aria-label','Custom room and item');label.append(input);}else{label.textContent=item;}
+        const col=document.createElement('div');col.className='col-4';const qty=document.createElement('input');qty.type='number';qty.min='0';qty.max='999';qty.step='1';qty.value='0';qty.className='form-control';qty.setAttribute('aria-label','Quantity: '+item);col.append(qty);row.append(label,col);parent.append(row);
+      }
+      Object.entries(rooms).forEach(([room,items])=>{const section=document.createElement('details');section.className='mb-2 p-2 border';const title=document.createElement('summary');title.textContent=room;section.append(title);items.forEach(item=>addItem(section,room,item));inventory.append(section);});
+      document.getElementById('sssAddItem').onclick=()=>addItem(inventory,'Custom','Custom item',true);
+      const canvas=document.getElementById('sssSignature'),ctx=canvas.getContext('2d');ctx.lineWidth=4;ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#0b1e3d';let pointer=null,signed=false;
+      function point(e){const r=canvas.getBoundingClientRect();return [(e.clientX-r.left)*canvas.width/r.width,(e.clientY-r.top)*canvas.height/r.height];}
+      canvas.addEventListener('pointerdown',e=>{if(pointer!==null||e.button!==0)return;e.preventDefault();pointer=e.pointerId;canvas.setPointerCapture(pointer);ctx.beginPath();ctx.moveTo(...point(e));});
+      canvas.addEventListener('pointermove',e=>{if(e.pointerId!==pointer)return;ctx.lineTo(...point(e));ctx.stroke();signed=true;});
+      ['pointerup','pointercancel','lostpointercapture'].forEach(type=>canvas.addEventListener(type,e=>{if(e.pointerId===pointer)pointer=null;}));
+      document.getElementById('sssClear').onclick=()=>{ctx.clearRect(0,0,canvas.width,canvas.height);signed=false;};
+      async function prepareAttachment(file){
+        if(file.size<=512000)return file;
+        if(file.type==='application/pdf')throw new Error('PDF files must be 500 KB or less.');
+        const url=URL.createObjectURL(file);
+        try{
+          const image=new Image();
+          await new Promise((resolve,reject)=>{image.onload=resolve;image.onerror=()=>reject(new Error('A photo could not be opened. Please select another JPG or PNG.'));image.src=url;});
+          const scale=Math.min(1,1600/Math.max(image.naturalWidth,image.naturalHeight));
+          const photo=document.createElement('canvas');
+          let width=Math.max(1,Math.round(image.naturalWidth*scale)),height=Math.max(1,Math.round(image.naturalHeight*scale));
+          for(let attempt=0;attempt<10;attempt++){
+            photo.width=width;photo.height=height;
+            const context=photo.getContext('2d');
+            context.fillStyle='#fff';context.fillRect(0,0,width,height);context.drawImage(image,0,0,width,height);
+            for(const quality of [0.85,0.72,0.6,0.48]){
+              const blob=await new Promise(resolve=>photo.toBlob(resolve,'image/jpeg',quality));
+              if(blob&&blob.type==='image/jpeg'&&blob.size>0&&blob.size<=512000)return new File([blob],file.name.replace(/\.[^.]+$/,'')+'.jpg',{type:'image/jpeg'});
+            }
+            width=Math.max(1,Math.round(width*0.75));height=Math.max(1,Math.round(height*0.75));
+          }
+          throw new Error('A photo could not be compressed. Please select a smaller photo.');
+        }finally{URL.revokeObjectURL(url);}
+      }
+      let submitting=false;
+      form.addEventListener('submit',async e=>{
+        e.preventDefault();if(currentStep!==5||submitting)return;
+        const status=document.getElementById('sssSubmitStatus');
+        for(const step of steps){for(const field of step.querySelectorAll('input,select,textarea')){if(!field.checkValidity()){updateStep(Number(step.dataset.step));field.closest('details')?.setAttribute('open','');field.reportValidity();return;}}}
+        if(!signed){status.textContent='Please sign before submitting.';return;}
+        const fd=new FormData(form), token=fd.get('cf-turnstile-response');
+        if(!token){status.textContent='Please complete the security verification.';return;}
+        const items=[];
+        for(const row of inventory.querySelectorAll('[data-room]')){
+          const qty=Number(row.querySelector('input[type=number]').value);if(!qty)continue;
+          const label=row.firstElementChild;const item=(label.querySelector('input')?.value||label.textContent).trim();
+          if(!item){updateStep(3);status.textContent='Please name every custom inventory item.';alert('Please name every custom inventory item.');return;}
+          items.push({room:row.dataset.room,item,qty});
+        }
+        const payload={fullName:String(fd.get('name')||'').trim(),email:String(fd.get('email')||'').trim(),phone:String(fd.get('phone')||'').trim(),company:fd.get('company'),movingFrom:fd.get('moving_from'),movingTo:fd.get('moving_to'),moveDate:fd.get('moving_date'),dateFlexible:fd.get('date_flexible'),propertyType:fd.get('property_type'),numberOfRooms:fd.get('number_of_rooms'),access:fd.get('access'),services:fd.getAll('services[]'),itemCategories:fd.getAll('items[]'),notes:fd.get('message'),preferredContact:fd.get('preferred_contact'),inventory:items,termsAccepted:document.getElementById('sssAccept').checked,signerName:document.getElementById('sssSigner').value.trim(),signature:canvas.toDataURL('image/png'),clientSignedAt:new Date().toISOString(),turnstileToken:token};
+        if(!payload.fullName||!payload.phone||!payload.signerName){status.textContent='Please enter your name, phone and signer name.';return;}
+        const files=Array.from(document.getElementById('sssFiles').files);
+        if(files.length>3||files.some(f=>!f.size||!['application/pdf','image/jpeg','image/png'].includes(f.type))){status.textContent='Select up to three non-empty PDF, JPG or PNG files.';return;}
+        if(files.some(f=>f.type==='application/pdf'&&f.size>512000)){status.textContent='PDF files must be 500 KB or less.';return;}
+        const button=form.querySelector('button[type=submit]');submitting=true;button.disabled=true;status.textContent='Preparing your attachments…';
+        let prepared=[];
+        try{for(const file of files)prepared.push(await prepareAttachment(file));}
+        catch(error){status.textContent=error.message||'A photo could not be prepared.';button.disabled=false;submitting=false;return;}
+        status.textContent='Sending your quotation request…';
+        try{
+          payload.attachments=await Promise.all(prepared.map(f=>new Promise((resolve,reject)=>{const reader=new FileReader();reader.onerror=reject;reader.onload=()=>resolve({name:f.name,mime:f.type,data:String(reader.result).split(',')[1]});reader.readAsDataURL(f);})));const body=JSON.stringify(payload);
+          if(new TextEncoder().encode(body).length>2300000)throw new Error('Request too large');
+          const response=await fetch('https://movecore-api-test.marshallnadine91.workers.dev/quotation-requests/submit',{method:'POST',headers:{'Content-Type':'application/json'},body});
+          const result=await response.json();if(!response.ok||result.success!==true)throw new Error('Submission could not be confirmed. Please try again or contact SSS.');
+          status.textContent='Thank you! Your quotation request has been received. Reference: '+result.requestId;
+          form.reset();inventory.querySelectorAll('input[type=number]').forEach(x=>x.value='0');document.getElementById('sssClear').click();
+          form.querySelectorAll('button,input,select,textarea').forEach(x=>x.disabled=true);
+        }catch(error){status.textContent='Submission could not be confirmed. Please contact SSS if unsure before retrying.';button.disabled=false;submitting=false;window.turnstile?.reset();}
+      });
       form.querySelectorAll('.quote-next').forEach(function(button) {
         button.addEventListener('click', function() {
-          if (validateCurrentStep() && currentStep < 3) {
+          if (validateCurrentStep() && currentStep < steps.length) {
             updateStep(currentStep + 1);
           }
         });
       });
 
-      form.querySelectorAll('.quote-back').forEach(function(button) {
+      form.querySelectorAll('.quote-step-actions .quote-back').forEach(function(button) {
         button.addEventListener('click', function() {
           if (currentStep > 1) updateStep(currentStep - 1);
         });
